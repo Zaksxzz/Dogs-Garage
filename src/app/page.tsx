@@ -140,9 +140,9 @@ export default function Home() {
       </section>
       
       {/* About Section */}
-      <section id="about" className="py-16 lg:py-24 bg-secondary/30">
+      <section id="about" className="pt-16 pb-24 lg:pt-24 lg:pb-32 bg-secondary/30">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-12 items-start">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="order-2 md:order-1">
               <h2 className="font-headline text-4xl md:text-5xl font-black">
                 Conheça o Especialista: Rafael Michelan
