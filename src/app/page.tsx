@@ -2,11 +2,10 @@ import Image from 'next/image';
 import Link from 'next/link';
 import {
   ArrowRight,
-  Bone,
-  HeartHandshake,
-  Home as HomeIcon,
-  Sparkles,
-  ClipboardList,
+  Wrench,
+  Gauge,
+  Car,
+  Shield,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
@@ -28,49 +27,49 @@ import { placeholderImages } from '@/lib/images';
 
 const services = [
   {
-    icon: <Sparkles className="w-8 h-8 text-primary" />,
-    title: 'Banho & Tosa',
+    icon: <Wrench className="w-8 h-8 text-primary" />,
+    title: 'Mecânica Geral',
     description:
-      'Estilo e higiene para o seu pet, com produtos de alta qualidade e profissionais carinhosos.',
+      'Diagnóstico e reparo de motores, freios, suspensão e mais, com peças de alta qualidade.',
   },
   {
-    icon: <Bone className="w-8 h-8 text-primary" />,
-    title: 'Adestramento',
+    icon: <Gauge className="w-8 h-8 text-primary" />,
+    title: 'Performance',
     description:
-      'Técnicas de reforço positivo para ensinar bons comportamentos e fortalecer seu vínculo.',
+      'Extraia o máximo do seu carro com nossos serviços de preparação e customização.',
   },
   {
-    icon: <HeartHandshake className="w-8 h-8 text-primary" />,
-    title: 'Cuidado Diário',
+    icon: <Car className="w-8 h-8 text-primary" />,
+    title: 'Funilaria e Pintura',
     description:
-      'Um dia divertido e seguro para seu cão em nossa creche, com muitas atividades e socialização.',
+      'Recuperação de lataria e pintura com acabamento impecável para seu carro parecer novo.',
   },
   {
-    icon: <HomeIcon className="w-8 h-8 text-primary" />,
-    title: 'Hospedagem',
+    icon: <Shield className="w-8 h-8 text-primary" />,
+    title: 'Revisão Preventiva',
     description:
-      'Seu melhor amigo em um lar longe de casa, com conforto, segurança e muito carinho.',
+      'Garanta a segurança e a durabilidade do seu veículo com nossos check-ups completos.',
   },
 ];
 
 const testimonials = [
   {
-    name: 'Carla Silva',
-    avatar: 'CS',
+    name: 'Carlos Almeida',
+    avatar: 'CA',
     image: 'https://picsum.photos/seed/avatar1/100/100',
-    text: 'O Rafael é incrível! Meu cachorro, Tobby, nunca esteve tão feliz e bem-comportado. O serviço de adestramento transformou nossa rotina. Recomendo de olhos fechados!',
+    text: 'O pessoal da Dogs Garage é fera! Meu carro antigo estava com um problema no motor que ninguém resolvia. Eles não só acharam o defeito como deixaram o carro melhor que novo. Confiança total!',
   },
   {
-    name: 'João Pereira',
-    avatar: 'JP',
+    name: 'Juliana Lima',
+    avatar: 'JL',
     image: 'https://picsum.photos/seed/avatar2/100/100',
-    text: 'Deixo minha labradora, a Luna, na creche da Dogs Garage sempre que viajo. Tenho total confiança na equipe. Eles cuidam dela como se fosse da família.',
+    text: 'Levei meu carro para uma revisão antes de viajar e o atendimento foi impecável. Transparentes, rápidos e com um preço justo. Virei cliente fiel.',
   },
   {
-    name: 'Mariana Costa',
-    avatar: 'MC',
+    name: 'Ricardo Souza',
+    avatar: 'RS',
     image: 'https://picsum.photos/seed/avatar3/100/100',
-    text: 'O serviço de banho e tosa é impecável. O pelo do meu spitz alemão fica perfeito e ele volta super cheiroso e tranquilo. A melhor da cidade!',
+    text: 'Fiz a pintura e funilaria do meu carro na Dogs Garage e o resultado ficou espetacular. O carro parece que acabou de sair da concessionária. Trabalho de artista!',
   },
 ];
 
@@ -99,11 +98,11 @@ export default function Home() {
         <div className="relative h-full flex flex-col items-center justify-end text-center p-8 text-foreground">
           <div className="max-w-4xl mx-auto pb-12">
             <h1 className="font-headline text-4xl md:text-6xl font-bold tracking-tight">
-              Cuidado Premium para o Seu Melhor Amigo
+              Sua Oficina de Confiança para Todos os Modelos
             </h1>
             <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto">
               Na Dogs Garage, combinamos paixão e expertise para oferecer os
-              melhores serviços para o seu cão.
+              melhores serviços para o seu carro.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
               <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
@@ -129,8 +128,7 @@ export default function Home() {
               Nossos Serviços
             </h2>
             <p className="mt-2 text-lg text-muted-foreground max-w-2xl mx-auto">
-              Tudo o que seu cão precisa para uma vida feliz e saudável, em um
-              só lugar.
+              Tudo o que seu carro precisa para rodar com segurança e performance, em um só lugar.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -165,7 +163,7 @@ export default function Home() {
                 Conheça o Especialista: Rafael Michelan
               </h2>
               <p className="mt-4 text-lg text-muted-foreground">
-                Com mais de 15 anos de experiência e uma paixão que transcende a profissão, Rafael Michelan é a alma da Dogs Garage. Sua abordagem combina técnica, paciência e um profundo amor pelos animais, garantindo que cada cão receba um tratamento individualizado e eficaz.
+                Com mais de 15 anos de experiência e uma paixão que transcende a profissão, Rafael Michelan é a alma da Dogs Garage. Sua abordagem combina técnica, transparência e um profundo conhecimento de mecânica para garantir que cada carro receba um tratamento de excelência.
               </p>
               <Button asChild variant="link" className="mt-4 p-0 text-primary text-lg">
                 <Link href="/about">
@@ -199,7 +197,7 @@ export default function Home() {
               O que Nossos Clientes Dizem
             </h2>
             <p className="mt-2 text-lg text-muted-foreground">
-              A confiança de quem nos conhece é nossa maior recompensa.
+              A confiança de quem acelera com a gente é nosso maior combustível.
             </p>
           </div>
           <Carousel
@@ -241,10 +239,10 @@ export default function Home() {
       <section id="gallery-preview" className="py-16 lg:py-24">
         <div className="container mx-auto px-4 text-center">
           <h2 className="font-headline text-3xl md:text-4xl font-bold">
-            Momentos Felizes na Dogs Garage
+            Nossos Projetos em Destaque
           </h2>
           <p className="mt-2 text-lg text-muted-foreground max-w-2xl mx-auto">
-            Uma espiada nos nossos clientes de quatro patas aproveitando o dia.
+            Uma espiada em alguns dos carros que passaram por nossa garagem.
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
             {galleryImages.map((image) => (

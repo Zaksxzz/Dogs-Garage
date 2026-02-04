@@ -24,8 +24,8 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import {
-  generateDogCareBlogContent,
-  type GenerateDogCareBlogContentOutput,
+  generateCarCareBlogContent,
+  type GenerateCarCareBlogContentOutput,
 } from '@/ai/flows/generate-dog-care-blog-content';
 import { useToast } from '@/hooks/use-toast';
 import { BlogPost } from './blog-post';
@@ -41,7 +41,7 @@ const formSchema = z.object({
 export function BlogGenerator() {
   const [isGenerating, setIsGenerating] = useState(false);
   const [generatedContent, setGeneratedContent] =
-    useState<GenerateDogCareBlogContentOutput | null>(null);
+    useState<GenerateCarCareBlogContentOutput | null>(null);
   const { toast } = useToast();
 
   const form = useForm<z.infer<typeof formSchema>>({
@@ -58,7 +58,7 @@ export function BlogGenerator() {
     setIsGenerating(true);
     setGeneratedContent(null);
     try {
-      const result = await generateDogCareBlogContent(values);
+      const result = await generateCarCareBlogContent(values);
       setGeneratedContent(result);
     } catch (error) {
       console.error(error);
@@ -85,7 +85,7 @@ export function BlogGenerator() {
                         <FormItem>
                             <FormLabel>Tópico do Post</FormLabel>
                             <FormControl>
-                            <Input placeholder="Ex: Como escolher a melhor ração para filhotes" {...field} />
+                            <Input placeholder="Ex: Manutenção de freios ABS" {...field} />
                             </FormControl>
                             <FormMessage />
                         </FormItem>
@@ -98,7 +98,7 @@ export function BlogGenerator() {
                         <FormItem>
                             <FormLabel>Palavras-chave</FormLabel>
                             <FormControl>
-                            <Input placeholder="Ex: ração, filhote, nutrição" {...field} />
+                            <Input placeholder="Ex: freio, segurança, pastilhas" {...field} />
                             </FormControl>
                             <FormMessage />
                         </FormItem>
@@ -120,7 +120,7 @@ export function BlogGenerator() {
                                 <SelectContent>
                                 <SelectItem value="informativo">Informativo</SelectItem>
                                 <SelectItem value="amigável">Amigável</SelectItem>
-                                <SelectItem value="bem-humorado">Bem-humorado</SelectItem>
+                                <SelectItem value="técnico">Técnico</SelectItem>
                                 <SelectItem value="profissional">Profissional</SelectItem>
                                 </SelectContent>
                             </Select>

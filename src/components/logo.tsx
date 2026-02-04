@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { PawPrint } from 'lucide-react';
+import { Wrench } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 export function Logo({ className }: { className?: string }) {
@@ -11,7 +11,7 @@ export function Logo({ className }: { className?: string }) {
         className
       )}
     >
-      <PawPrint className="h-6 w-6" />
+      <Wrench className="h-6 w-6" />
       <span className="font-headline">Dogs Garage</span>
     </Link>
   );

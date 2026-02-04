@@ -11,7 +11,7 @@ export default function BlogPage() {
           Blog Inteligente da Dogs Garage
         </h1>
         <p className="mt-4 text-lg text-muted-foreground">
-          Bem-vindo ao nosso espaço de conteúdo, onde a inteligência artificial nos ajuda a criar posts, dicas e artigos sobre o universo canino. Explore tópicos sobre cuidados, produtos, serviços e truques para a vida com seu pet.
+          Bem-vindo ao nosso espaço de conteúdo, onde a inteligência artificial nos ajuda a criar posts, dicas e artigos sobre o universo automotivo. Explore tópicos sobre manutenção, performance, customização e as últimas novidades do mercado.
         </p>
         <p className="mt-4 text-lg text-muted-foreground">
           Use nossa ferramenta para gerar um post sobre o tópico de sua escolha!

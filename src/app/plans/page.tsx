@@ -5,41 +5,41 @@ import Link from 'next/link';
 
 const plans = [
   {
-    name: 'Plano Patas Básicas',
-    price: 'R$150',
-    period: 'mês',
-    description: 'O essencial para manter seu cão feliz e bem cuidado.',
+    name: 'Plano Básico',
+    price: 'R$180',
+    period: 'revisão',
+    description: 'O essencial para manter seu carro seguro e em dia.',
     features: [
-      '1 banho por mês',
-      'Acesso à creche 1x por semana',
-      'Socialização supervisionada',
-      'Relatórios diários básicos',
+      'Troca de óleo e filtro',
+      'Verificação de fluidos',
+      'Inspeção de freios',
+      'Check-up de segurança com 20 itens',
     ],
     isPopular: false,
   },
   {
-    name: 'Plano Golden Leash',
-    price: 'R$280',
-    period: 'mês',
+    name: 'Plano Performance',
+    price: 'R$350',
+    period: 'revisão',
     description: 'O pacote mais popular, com o equilíbrio perfeito de serviços.',
     features: [
-      '2 banhos e 1 tosa higiênica por mês',
-      'Acesso à creche 3x por semana',
-      '1 aula de adestramento em grupo por mês',
-      'Relatórios diários com fotos',
+      'Todos os itens do Plano Básico',
+      'Alinhamento e balanceamento',
+      'Limpeza do sistema de injeção',
+      'Diagnóstico eletrônico completo',
     ],
     isPopular: true,
   },
   {
-    name: 'Plano Coleira de Diamante',
-    price: 'R$450',
-    period: 'mês',
-    description: 'O tratamento VIP completo para o seu melhor amigo.',
+    name: 'Plano Premium',
+    price: 'R$550',
+    period: 'revisão',
+    description: 'O tratamento VIP completo para o seu veículo.',
     features: [
-      '4 banhos e 2 tosas por mês',
-      'Acesso ilimitado à creche',
-      '2 aulas de adestramento particulares por mês',
-      'Acompanhamento veterinário preventivo',
+      'Todos os itens do Plano Performance',
+      'Troca do filtro de ar-condicionado',
+      'Higienização do ar-condicionado',
+      'Check-up premium com 50 itens',
     ],
     isPopular: false,
   },
@@ -53,7 +53,7 @@ export default function PlansPage() {
           Planos e Preços
         </h1>
         <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-          Escolha o plano perfeito para as necessidades do seu cão e do seu bolso.
+          Escolha o plano de manutenção perfeito para as necessidades do seu carro.
         </p>
       </div>
 

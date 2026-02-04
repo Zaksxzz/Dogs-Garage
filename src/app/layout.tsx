@@ -5,8 +5,8 @@ import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 
 export const metadata: Metadata = {
-  title: 'Dogs Garage',
-  description: 'Cuidando do seu melhor amigo com expertise e carinho.',
+  title: 'Dogs Garage - Oficina Mecânica',
+  description: 'Sua oficina de confiança para reparos e manutenção de veículos.',
 };
 
 export default function RootLayout({

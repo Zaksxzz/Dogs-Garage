@@ -74,7 +74,7 @@ export default function ContactPage() {
                     <Mail className="w-8 h-8 text-primary"/>
                     <div>
                         <CardTitle>Email</CardTitle>
-                        <CardDescription>Para dúvidas e agendamentos</CardDescription>
+                        <CardDescription>Para dúvidas e orçamentos</CardDescription>
                     </div>
                 </CardHeader>
                 <CardContent>
@@ -140,7 +140,7 @@ export default function ContactPage() {
                       <FormItem>
                         <FormLabel>Assunto</FormLabel>
                         <FormControl>
-                          <Input placeholder="Dúvida sobre o plano..." {...field} />
+                          <Input placeholder="Orçamento para revisão..." {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>

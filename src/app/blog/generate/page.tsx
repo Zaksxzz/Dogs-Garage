@@ -8,7 +8,7 @@ export default function GenerateBlogPage() {
                     Gerador de Conteúdo com IA
                 </h1>
                 <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-                    Preencha os campos abaixo para que nossa inteligência artificial crie um post exclusivo para você sobre cuidados com cães.
+                    Preencha os campos abaixo para que nossa inteligência artificial crie um post exclusivo para você sobre cuidados com carros.
                 </p>
             </div>
             <BlogGenerator />

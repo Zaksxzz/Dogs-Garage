@@ -1,41 +1,41 @@
 'use server';
 /**
- * @fileOverview A blog content generation AI agent.
+ * @fileOverview A blog content generation AI agent for a car workshop.
  *
- * - generateDogCareBlogContent - A function that generates blog content about dog care.
- * - GenerateDogCareBlogContentInput - The input type for the generateDogCareBlogContent function.
- * - GenerateDogCareBlogContentOutput - The return type for the generateDogCareBlogContent function.
+ * - generateCarCareBlogContent - A function that generates blog content about car care.
+ * - GenerateCarCareBlogContentInput - The input type for the generateCarCareBlogContent function.
+ * - GenerateCarCareBlogContentOutput - The return type for the generateCarCareBlogContent function.
  */
 
 import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
 
-const GenerateDogCareBlogContentInputSchema = z.object({
-  topic: z.string().describe('The topic of the dog care blog post.'),
+const GenerateCarCareBlogContentInputSchema = z.object({
+  topic: z.string().describe('The topic of the car care blog post.'),
   keywords: z.string().describe('Keywords to include in the blog post.'),
-  style: z.string().describe('The writing style of the blog post (e.g., informative, friendly, humorous).'),
+  style: z.string().describe('The writing style of the blog post (e.g., informative, friendly, technical).'),
   length: z.string().describe('The desired length of the blog post (e.g., short, medium, long).'),
 });
-export type GenerateDogCareBlogContentInput = z.infer<typeof GenerateDogCareBlogContentInputSchema>;
+export type GenerateCarCareBlogContentInput = z.infer<typeof GenerateCarCareBlogContentInputSchema>;
 
-const GenerateDogCareBlogContentOutputSchema = z.object({
+const GenerateCarCareBlogContentOutputSchema = z.object({
   title: z.string().describe('The title of the blog post.'),
-  content: z.string().describe('The generated blog content, including product and service recommendations and lifehacks.'),
+  content: z.string().describe('The generated blog content, including maintenance tips, product recommendations, and expert advice.'),
 });
-export type GenerateDogCareBlogContentOutput = z.infer<typeof GenerateDogCareBlogContentOutputSchema>;
+export type GenerateCarCareBlogContentOutput = z.infer<typeof GenerateCarCareBlogContentOutputSchema>;
 
-export async function generateDogCareBlogContent(input: GenerateDogCareBlogContentInput): Promise<GenerateDogCareBlogContentOutput> {
-  return generateDogCareBlogContentFlow(input);
+export async function generateCarCareBlogContent(input: GenerateCarCareBlogContentInput): Promise<GenerateCarCareBlogContentOutput> {
+  return generateCarCareBlogContentFlow(input);
 }
 
 const prompt = ai.definePrompt({
-  name: 'generateDogCareBlogContentPrompt',
-  input: {schema: GenerateDogCareBlogContentInputSchema},
-  output: {schema: GenerateDogCareBlogContentOutputSchema},
-  prompt: `You are a blog writer specializing in dog care, writing for "Dogs Garage".
+  name: 'generateCarCareBlogContentPrompt',
+  input: {schema: GenerateCarCareBlogContentInputSchema},
+  output: {schema: GenerateCarCareBlogContentOutputSchema},
+  prompt: `You are a blog writer specializing in car care and maintenance, writing for "Dogs Garage".
 
   You will generate a blog post about the given topic, incorporating the provided keywords and adhering to the specified writing style and length.
-  The blog post should include product and service recommendations, and useful lifehacks for pet owners.
+  The blog post should include maintenance tips, product recommendations, and expert advice for car owners.
 
   Topic: {{{topic}}}
   Keywords: {{{keywords}}}
@@ -46,11 +46,11 @@ const prompt = ai.definePrompt({
   `,
 });
 
-const generateDogCareBlogContentFlow = ai.defineFlow(
+const generateCarCareBlogContentFlow = ai.defineFlow(
   {
-    name: 'generateDogCareBlogContentFlow',
-    inputSchema: GenerateDogCareBlogContentInputSchema,
-    outputSchema: GenerateDogCareBlogContentOutputSchema,
+    name: 'generateCarCareBlogContentFlow',
+    inputSchema: GenerateCarCareBlogContentInputSchema,
+    outputSchema: GenerateCarCareBlogContentOutputSchema,
   },
   async input => {
     const {output} = await prompt(input);

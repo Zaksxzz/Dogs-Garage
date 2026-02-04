@@ -2,93 +2,93 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "A happy dog running in a field.",
-      "imageUrl": "https://images.unsplash.com/photo-1554830072-52d78d0d4c18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFwcHklMjBkb2d8ZW58MHx8fHwxNzcwMTY4NzIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "happy dog"
+      "description": "Uma oficina mecânica moderna e bem equipada.",
+      "imageUrl": "https://images.unsplash.com/photo-1623974358990-b59368375b42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXIlMjB3b3Jrc2hvcHxlbnwwfHx8fDE3NzAyNDAwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car workshop"
     },
     {
       "id": "rafael-michelan",
-      "description": "Portrait of Rafael Michelan, dog care specialist.",
+      "description": "Retrato de Rafael Michelan, especialista em mecânica.",
       "imageUrl": "https://images.unsplash.com/photo-1624395213043-fa2e123b2656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzAwNzk1MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "man portrait"
     },
     {
       "id": "rafael-michelan-full",
-      "description": "Full-body portrait of Rafael Michelan with a dog.",
-      "imageUrl": "https://images.unsplash.com/photo-1601758003453-6c950f17727d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBkb2d8ZW58MHx8fHwxNzcwMTU2NTk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "man dog"
+      "description": "Rafael Michelan trabalhando no motor de um carro.",
+      "imageUrl": "https://images.unsplash.com/photo-1621926901904-83a33bf553f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWNoYW5pYyUyMHdvcmtpbmd8ZW58MHx8fHwxNzcwMjQwMTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mechanic working"
     },
     {
       "id": "gallery-1",
-      "description": "A golden retriever playing with a ball.",
-      "imageUrl": "https://images.unsplash.com/photo-1625679895477-526b21a77f0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkb2clMjBwbGF5fGVufDB8fHx8MTc3MDE2ODcyMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dog play"
+      "description": "Um carro clássico amarelo esportivo.",
+      "imageUrl": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbGFzc2ljJTIwY2FyfGVufDB8fHx8MTc3MDI0MDEwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classic car"
     },
     {
       "id": "gallery-2",
-      "description": "A small puppy sleeping in a basket.",
-      "imageUrl": "https://images.unsplash.com/photo-1604813872475-641007c2f1ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwdXBweSUyMHNsZWVwfGVufDB8fHx8MTc3MDE2ODcyMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "puppy sleep"
+      "description": "Detalhe de um motor de carro potente.",
+      "imageUrl": "https://images.unsplash.com/photo-1599432428839-819a3b6f2b68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBlbmdpbmV8ZW58MHx8fHwxNzcwMjQwMjAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "engine detail"
     },
     {
       "id": "gallery-3",
-      "description": "A dog getting a bath and looking happy.",
-      "imageUrl": "https://images.unsplash.com/photo-1628101109362-1fa013adf532?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkb2clMjBiYXRofGVufDB8fHx8MTc3MDE2ODcyMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dog bath"
+      "description": "Mecânico trocando o pneu de um carro.",
+      "imageUrl": "https://images.unsplash.com/photo-1631557813349-4a32398b9a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aXJlJTIwY2hhbmdlfGVufDB8fHx8MTc3MDI0MDMwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tire change"
     },
     {
       "id": "gallery-4",
-      "description": "A person training a german shepherd.",
-      "imageUrl": "https://images.unsplash.com/photo-1599397101162-7305f6cf8db1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkb2clMjB0cmFpbmluZ3xlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dog training"
+      "description": "Processo de pintura de um carro na cabine.",
+      "imageUrl": "https://images.unsplash.com/photo-1549295175-6a56e29a9a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBwYWludGluZ3xlbnwwfHx8fDE3NzAyNDA0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car painting"
     },
     {
       "id": "gallery-5",
-      "description": "Two dogs playing together in a yard.",
-      "imageUrl": "https://images.unsplash.com/photo-1620325698009-4163b8f6d501?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkb2dzJTIwcGxheXxlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dogs play"
+      "description": "Ferramentas de mecânico organizadas.",
+      "imageUrl": "https://images.unsplash.com/photo-1616762303531-15a20959f635?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWNoYW5pYyUyMHRvb2xzfGVufDB8fHx8MTc3MDI0MDUwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mechanic tools"
     },
     {
       "id": "gallery-6",
-      "description": "A fluffy white dog after grooming.",
-      "imageUrl": "https://images.unsplash.com/photo-1588269845464-8993565cac3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkb2clMjBncm9vbWluZ3xlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dog grooming"
+      "description": "Roda customizada em um carro esportivo.",
+      "imageUrl": "https://images.unsplash.com/photo-1617436289053-f72590204735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdXN0b20lMjB3aGVlbHxlbnwwfHx8fDE3NzAyNDA2MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "custom wheel"
     },
     {
       "id": "gallery-7",
-      "description": "A close-up of a smiling corgi.",
-      "imageUrl": "https://images.unsplash.com/photo-1648316465628-f21950bedc4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb3JnaSUyMHNtaWxlfGVufDB8fHx8MTc3MDE2ODcyMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "corgi smile"
+      "description": "Interior de couro de um carro de luxo.",
+      "imageUrl": "https://images.unsplash.com/photo-1563729329712-8430b1c09887?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzAyNDA3MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car interior"
     },
     {
       "id": "gallery-8",
-      "description": "A dog on an agility course.",
-      "imageUrl": "https://images.unsplash.com/photo-1539692443065-f8a9c4af6b5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZG9nJTIwYWdpbGl0eXxlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dog agility"
+      "description": "Mecânico usando um tablet para diagnóstico de carro.",
+      "imageUrl": "https://images.unsplash.com/photo-1605513233519-d9f752445831?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBkaWFnbm9zdGljc3xlbnwwfHx8fDE3NzAyNDA4MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car diagnostics"
     },
     {
-      "id": "service-grooming",
-      "description": "A well-groomed poodle posing.",
-      "imageUrl": "https://images.unsplash.com/photo-1581887936036-3f4f7f0b6679?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkb2clMjBncm9vbWluZ3xlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dog grooming"
+      "id": "service-painting",
+      "description": "Pintor profissional aplicando verniz em um carro.",
+      "imageUrl": "https://images.unsplash.com/photo-1549295175-6a56e29a9a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBwYWludGluZ3xlbnwwfHx8fDE3NzAyNDA0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car painting"
     },
     {
-      "id": "service-training",
-      "description": "A person teaching a dog to sit.",
-      "imageUrl": "https://images.unsplash.com/photo-1531531534025-0b78da954d21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkb2clMjB0cmFpbmluZ3xlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dog training"
+      "id": "service-engine",
+      "description": "Mecânico trabalhando em um motor complexo.",
+      "imageUrl": "https://images.unsplash.com/photo-1487754180456-0e6d34a2c046?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBlbmdpbmUlMjByZXBhaXJ8ZW58MHx8fHwxNzcwMjQwOTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "engine repair"
     },
     {
-      "id": "service-daycare",
-      "description": "A group of happy dogs playing together in a daycare.",
-      "imageUrl": "https://images.unsplash.com/photo-1627323721367-94128c3fa0f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkb2dzJTIwcGxheWluZ3xlbnwwfHx8fDE3NzAwNzQ3ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dogs playing"
+      "id": "service-checkup",
+      "description": "Um carro levantado em um elevador para uma revisão.",
+      "imageUrl": "https://images.unsplash.com/photo-1566024169399-131f3a7a2a89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBjaGVja3VwfGVufDB8fHx8MTc3MDI0MTAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car checkup"
     },
     {
-      "id": "service-hotel",
-      "description": "A dog resting in a cozy bed in a dog hotel.",
-      "imageUrl": "https://images.unsplash.com/photo-1515444714064-a0b5721ca5f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkb2clMjBzbGVlcHxlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dog sleep"
+      "id": "service-custom",
+      "description": "Um carro esportivo customizado em exibição.",
+      "imageUrl": "https://images.unsplash.com/photo-1603584956184-fb4d5b0373e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdXN0b20lMjBjYXJ8ZW58MHx8fHwxNzcwMjQxMTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "custom car"
     }
   ]
 }

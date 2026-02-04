@@ -1,41 +1,41 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Bone, HeartHandshake, Home as HomeIcon, Sparkles, CheckCircle } from 'lucide-react';
+import { ArrowRight, Wrench, Sparkles, CheckCircle, PaintRoller, ClipboardCheck } from 'lucide-react';
 import Link from 'next/link';
 import { placeholderImages } from '@/lib/images';
 
 const services = [
   {
-    id: 'banho-tosa',
+    id: 'funilaria-pintura',
+    icon: <PaintRoller className="w-10 h-10 text-primary" />,
+    title: 'Funilaria & Pintura',
+    longDescription: 'Devolvemos a aparência de novo ao seu carro. Nossos serviços de funilaria e pintura utilizam materiais de ponta e técnicas avançadas para reparar desde pequenos arranhões até grandes amassados, com um acabamento perfeito e duradouro.',
+    features: ['Reparos em lataria e para-choques', 'Pintura automotiva completa ou parcial', 'Polimento e cristalização', 'Correspondência de cor computadorizada'],
+    imageId: 'service-painting',
+  },
+  {
+    id: 'manutencao-motor',
+    icon: <Wrench className="w-10 h-10 text-primary" />,
+    title: 'Manutenção de Motor',
+    longDescription: 'O coração do seu carro merece atenção especial. Somos especialistas em diagnóstico e reparo de todos os tipos de motores, garantindo performance, eficiência e longevidade. Do diagnóstico eletrônico à retífica completa.',
+    features: ['Diagnóstico avançado de motor', 'Reparo de sistemas de injeção', 'Troca de correias e correntes', 'Retífica de motores'],
+    imageId: 'service-engine',
+  },
+  {
+    id: 'revisao-completa',
+    icon: <ClipboardCheck className="w-10 h-10 text-primary" />,
+    title: 'Revisão Completa',
+    longDescription: 'A prevenção é o melhor caminho para evitar surpresas desagradáveis. Nossas revisões completas inspecionam todos os sistemas vitais do seu veículo, como freios, suspensão, pneus, fluidos e parte elétrica, seguindo as recomendações do fabricante.',
+    features: ['Check-up de mais de 50 itens', 'Troca de óleo e filtros', 'Inspeção de freios e suspensão', 'Diagnóstico eletrônico preventivo'],
+    imageId: 'service-checkup',
+  },
+  {
+    id: 'customizacao',
     icon: <Sparkles className="w-10 h-10 text-primary" />,
-    title: 'Banho & Tosa',
-    longDescription: 'Oferecemos um serviço completo de banho e tosa que vai além da estética. Utilizamos produtos hipoalergênicos e adequados para cada tipo de pelagem, garantindo a saúde da pele e do pelo do seu cão. Nossos profissionais são treinados para lidar com cães de todos os portes e temperamentos, proporcionando uma experiência tranquila e positiva.',
-    features: ['Banhos com produtos premium', 'Tosa higiênica e da raça', 'Hidratação de pelos', 'Corte de unhas e limpeza de ouvidos'],
-    imageId: 'service-grooming',
-  },
-  {
-    id: 'adestramento',
-    icon: <Bone className="w-10 h-10 text-primary" />,
-    title: 'Adestramento',
-    longDescription: 'Nosso programa de adestramento, liderado por Rafael Michelan, utiliza métodos baseados em reforço positivo para ensinar comandos básicos e avançados, resolver problemas de comportamento e fortalecer a comunicação entre você e seu cão. As aulas podem ser individuais ou em grupo.',
-    features: ['Adestramento básico e avançado', 'Socialização e resolução de problemas', 'Aulas em grupo ou particulares', 'Foco em reforço positivo'],
-    imageId: 'service-training',
-  },
-  {
-    id: 'cuidado-diario',
-    icon: <HeartHandshake className="w-10 h-10 text-primary" />,
-    title: 'Cuidado Diário (Creche)',
-    longDescription: 'Nossa creche é o lugar ideal para o seu cão passar o dia enquanto você trabalha. Com um ambiente seguro, espaçoso e cheio de atividades, garantimos que seu pet terá muita diversão, exercícios e socialização com outros cães, sempre sob a supervisão de nossa equipe experiente.',
-    features: ['Ampla área interna e externa', 'Atividades recreativas e de socialização', 'Supervisão constante por especialistas', 'Brinquedos interativos e ambiente climatizado'],
-    imageId: 'service-daycare',
-  },
-  {
-    id: 'hospedagem',
-    icon: <HomeIcon className="w-10 h-10 text-primary" />,
-    title: 'Hospedagem',
-    longDescription: 'Quando você precisar viajar, pode contar com nosso hotel para cães. Oferecemos acomodações confortáveis e seguras, com rotina de passeios, alimentação nos horários corretos e muito carinho. Seu cão se sentirá em casa.',
-    features: ['Acomodações individuais e confortáveis', 'Rotina de passeios e atividades', 'Alimentação personalizada e monitoramento 24h', 'Contato constante com o dono via fotos e vídeos'],
-    imageId: 'service-hotel',
+    title: 'Customização',
+    longDescription: 'Quer um carro com a sua cara? Oferecemos projetos de customização para transformar seu veículo. Desde a instalação de rodas esportivas e suspensões especiais até upgrades de performance no motor, nós tornamos seu sonho realidade.',
+    features: ['Instalação de rodas e pneus especiais', 'Upgrades de suspensão e freios', 'Projetos de aumento de potência', 'Customização de interior e exterior'],
+    imageId: 'service-custom',
   },
 ];
 
@@ -45,10 +45,10 @@ export default function ServicesPage() {
             <div className="container mx-auto px-4 py-16 lg:py-24">
                 <div className="text-center mb-16">
                     <h1 className="font-headline text-4xl md:text-5xl font-bold">
-                        Serviços para uma Vida Plena
+                        Serviços para sua Máquina
                     </h1>
                     <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
-                        Na Dogs Garage, cada serviço é pensado para o bem-estar, saúde e felicidade do seu melhor amigo. Conheça em detalhes o que oferecemos.
+                        Na Dogs Garage, cada serviço é executado com precisão e paixão para garantir a máxima performance e segurança do seu veículo.
                     </p>
                 </div>
 
@@ -87,7 +87,7 @@ export default function ServicesPage() {
                                     </ul>
                                     <Button asChild className="!mt-8" size="lg">
                                         <Link href="/contact">
-                                            Entre em Contato <ArrowRight className="ml-2 h-5 w-5" />
+                                            Solicitar Orçamento <ArrowRight className="ml-2 h-5 w-5" />
                                         </Link>
                                     </Button>
                                 </div>

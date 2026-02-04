@@ -11,7 +11,7 @@ export default function GalleryPage() {
           Nossa Galeria
         </h1>
         <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-          Momentos de alegria, amizade e cuidado registrados em nossa casa.
+          Projetos, reparos e customizações que nos enchem de orgulho.
         </p>
       </div>
 
@@ -29,8 +29,8 @@ export default function GalleryPage() {
               sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
               data-ai-hint={image.imageHint}
             />
-             <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-              <p className="text-white text-sm">{image.description}</p>
+             <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+              <p className="text-white text-sm font-bold">{image.description}</p>
             </div>
           </div>
         ))}

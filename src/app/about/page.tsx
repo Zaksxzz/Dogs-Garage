@@ -14,7 +14,7 @@ export default function AboutPage() {
           </h1>
           <p className="mt-4 text-lg text-muted-foreground">
             A paixão e a expertise por trás da Dogs Garage.
-          </p>
+          p>
         </div>
 
         <Card className="overflow-hidden shadow-lg">
@@ -32,27 +32,27 @@ export default function AboutPage() {
             </div>
             <div className="md:col-span-2">
               <CardHeader>
-                <CardTitle className="font-headline text-3xl">Uma Vida Dedicada aos Cães</CardTitle>
+                <CardTitle className="font-headline text-3xl">Uma Vida Dedicada aos Motores</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-muted-foreground">
                 <p>
-                  Rafael Michelan não é apenas um adestrador e cuidador de cães; ele é um verdadeiro entusiasta e estudioso do comportamento canino. Com mais de 15 anos de experiência, Rafael transformou seu amor por animais em uma carreira de sucesso, ajudando centenas de cães e seus donos a construírem uma relação de harmonia, respeito e felicidade.
+                  Rafael Michelan não é apenas um mecânico; ele é um verdadeiro entusiasta e estudioso da engenharia automotiva. Com mais de 15 anos de experiência, Rafael transformou seu amor por carros em uma carreira de sucesso, ajudando centenas de motoristas a manterem seus veículos em perfeito estado, com segurança e performance.
                 </p>
                 
                 <h3 className="font-headline text-xl text-foreground pt-4">Nossa Filosofia</h3>
                 <p>
-                  "Acredito que cada cão é um indivíduo com uma personalidade única. Meu método de trabalho se baseia no reforço positivo, na paciência e na compreensão das necessidades específicas de cada animal. O objetivo não é apenas ensinar comandos, mas construir uma comunicação clara e um vínculo de confiança inabalável entre o cão e sua família."
+                  "Acredito que cada carro tem uma história e uma personalidade. Meu método de trabalho se baseia na transparência, na precisão e no uso de tecnologia de ponta. O objetivo não é apenas consertar problemas, mas construir uma relação de confiança com cada cliente, garantindo que seu carro receba o melhor cuidado possível."
                 </p>
 
                 <h3 className="font-headline text-xl text-foreground pt-4">Experiência e Qualificações</h3>
                 <ul className="list-disc list-inside space-y-2">
-                  <li>Certificado em Comportamento Animal Avançado.</li>
-                  <li>Especialista em Adestramento com Reforço Positivo.</li>
-                  <li>Mais de 15 anos de experiência prática em creches e hotéis para cães.</li>
-                  <li>Participante ativo de seminários e workshops internacionais sobre bem-estar canino.</li>
+                  <li>Certificado em Mecânica Avançada e Diagnóstico Eletrônico.</li>
+                  <li>Especialista em preparação de motores e customização.</li>
+                  <li>Mais de 15 anos de experiência prática em oficinas e equipes de corrida.</li>
+                  <li>Participante ativo de feiras e workshops internacionais sobre tecnologia automotiva.</li>
                 </ul>
                 <p className="pt-4">
-                  Na Dogs Garage, seu melhor amigo está em mãos experientes e, acima de tudo, carinhosas.
+                  Na Dogs Garage, seu carro está em mãos experientes e, acima de tudo, apaixonadas por automóveis.
                 </p>
               </CardContent>
             </div>
