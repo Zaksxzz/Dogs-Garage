@@ -140,7 +140,7 @@ export default function Home() {
       </section>
       
       {/* About Section */}
-      <section id="about" className="pt-16 pb-24 lg:pt-24 lg:pb-32 bg-secondary/30">
+      <section id="about" className="pt-16 pb-32 lg:pt-24 lg:pb-40 bg-secondary/30">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="order-2 md:order-1">
@@ -164,7 +164,7 @@ export default function Home() {
                      alt={rafaelImage.description}
                      width={320}
                      height={320}
-                     className="rounded-full object-cover"
+                     className="rounded-lg object-cover"
                      data-ai-hint={rafaelImage.imageHint}
                    />
                  </div>
