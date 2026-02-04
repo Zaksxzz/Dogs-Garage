@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "Uma oficina mecânica moderna e bem equipada.",
-      "imageUrl": "https://images.unsplash.com/photo-1623974358990-b59368375b42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXIlMjB3b3Jrc2hvcHxlbnwwfHx8fDE3NzAyNDAwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "car workshop"
+      "description": "Motor de um carro esportivo em destaque",
+      "imageUrl": "https://res.cloudinary.com/dkhpquobp/image/upload/v1770170951/5ffcd291-2c8f-4531-a7db-80909108cfaf.png",
+      "imageHint": "car engine"
     },
     {
       "id": "rafael-michelan",
