@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A happy dog running in a field.",
+      "imageUrl": "https://images.unsplash.com/photo-1554830072-52d78d0d4c18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFwcHklMjBkb2d8ZW58MHx8fHwxNzcwMTY4NzIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy dog"
+    },
+    {
+      "id": "rafael-michelan",
+      "description": "Portrait of Rafael Michelan, dog care specialist.",
+      "imageUrl": "https://images.unsplash.com/photo-1624395213043-fa2e123b2656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzAwNzk1MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "rafael-michelan-full",
+      "description": "Full-body portrait of Rafael Michelan with a dog.",
+      "imageUrl": "https://images.unsplash.com/photo-1601758003453-6c950f17727d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBkb2d8ZW58MHx8fHwxNzcwMTU2NTk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man dog"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A golden retriever playing with a ball.",
+      "imageUrl": "https://images.unsplash.com/photo-1625679895477-526b21a77f0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkb2clMjBwbGF5fGVufDB8fHx8MTc3MDE2ODcyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog play"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A small puppy sleeping in a basket.",
+      "imageUrl": "https://images.unsplash.com/photo-1604813872475-641007c2f1ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwdXBweSUyMHNsZWVwfGVufDB8fHx8MTc3MDE2ODcyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "puppy sleep"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A dog getting a bath and looking happy.",
+      "imageUrl": "https://images.unsplash.com/photo-1628101109362-1fa013adf532?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkb2clMjBiYXRofGVufDB8fHx8MTc3MDE2ODcyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog bath"
+    },
+    {
+      "id": "gallery-4",
+      "description": "A person training a german shepherd.",
+      "imageUrl": "https://images.unsplash.com/photo-1599397101162-7305f6cf8db1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkb2clMjB0cmFpbmluZ3xlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog training"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Two dogs playing together in a yard.",
+      "imageUrl": "https://images.unsplash.com/photo-1620325698009-4163b8f6d501?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkb2dzJTIwcGxheXxlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dogs play"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A fluffy white dog after grooming.",
+      "imageUrl": "https://images.unsplash.com/photo-1588269845464-8993565cac3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkb2clMjBncm9vbWluZ3xlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog grooming"
+    },
+    {
+      "id": "gallery-7",
+      "description": "A close-up of a smiling corgi.",
+      "imageUrl": "https://images.unsplash.com/photo-1648316465628-f21950bedc4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb3JnaSUyMHNtaWxlfGVufDB8fHx8MTc3MDE2ODcyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corgi smile"
+    },
+    {
+      "id": "gallery-8",
+      "description": "A dog on an agility course.",
+      "imageUrl": "https://images.unsplash.com/photo-1539692443065-f8a9c4af6b5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZG9nJTIwYWdpbGl0eXxlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog agility"
+    },
+    {
+      "id": "service-grooming",
+      "description": "A well-groomed poodle posing.",
+      "imageUrl": "https://images.unsplash.com/photo-1581887936036-3f4f7f0b6679?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkb2clMjBncm9vbWluZ3xlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog grooming"
+    },
+    {
+      "id": "service-training",
+      "description": "A person teaching a dog to sit.",
+      "imageUrl": "https://images.unsplash.com/photo-1531531534025-0b78da954d21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkb2clMjB0cmFpbmluZ3xlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog training"
+    },
+    {
+      "id": "service-daycare",
+      "description": "A group of happy dogs playing together in a daycare.",
+      "imageUrl": "https://images.unsplash.com/photo-1627323721367-94128c3fa0f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkb2dzJTIwcGxheWluZ3xlbnwwfHx8fDE3NzAwNzQ3ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dogs playing"
+    },
+    {
+      "id": "service-hotel",
+      "description": "A dog resting in a cozy bed in a dog hotel.",
+      "imageUrl": "https://images.unsplash.com/photo-1515444714064-a0b5721ca5f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkb2clMjBzbGVlcHxlbnwwfHx8fDE3NzAxNjg3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog sleep"
+    }
+  ]
 }
