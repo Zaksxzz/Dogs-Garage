@@ -76,9 +76,6 @@ const testimonials = [
 export default function Home() {
   const heroImage = placeholderImages.find((p) => p.id === 'hero');
   const rafaelImage = placeholderImages.find((p) => p.id === 'rafael-michelan');
-  const galleryImages = placeholderImages.filter((p) =>
-    p.id.startsWith('gallery-')
-  ).slice(0, 4);
 
   return (
     <div className="flex flex-col">
@@ -232,35 +229,6 @@ export default function Home() {
             <CarouselPrevious className="border-0 hover:bg-secondary"/>
             <CarouselNext className="border-0 hover:bg-secondary"/>
           </Carousel>
-        </div>
-      </section>
-      
-      {/* Gallery Preview */}
-      <section id="gallery-preview" className="py-16 lg:py-24 bg-secondary/30">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="font-headline text-4xl md:text-5xl font-black">
-            Nossos Projetos em Destaque
-          </h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-            Uma espiada em alguns dos carros que passaram por nossa garagem.
-          </p>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
-            {galleryImages.map((image) => (
-              <div key={image.id} className="relative aspect-square rounded-lg overflow-hidden">
-                <Image
-                  src={image.imageUrl}
-                  alt={image.description}
-                  fill
-                  className="object-cover"
-                  data-ai-hint={image.imageHint}
-                  sizes="(max-width: 768px) 50vw, 25vw"
-                />
-              </div>
-            ))}
-          </div>
-          <Button asChild size="lg" variant="outline" className="mt-12 rounded-full font-bold border-primary text-primary hover:bg-primary/10 hover:text-primary">
-            <Link href="/gallery">Ver Galeria Completa</Link>
-          </Button>
         </div>
       </section>
     </div>
