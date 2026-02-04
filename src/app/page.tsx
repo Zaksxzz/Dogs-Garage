@@ -74,26 +74,14 @@ const testimonials = [
 ];
 
 export default function Home() {
-  const heroImage = placeholderImages.find((p) => p.id === 'hero');
   const rafaelImage = placeholderImages.find((p) => p.id === 'rafael-michelan');
 
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative w-full h-[70vh] md:h-[90vh]">
-        {heroImage && (
-          <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
-            fill
-            className="object-cover"
-            priority
-            data-ai-hint={heroImage.imageHint}
-          />
-        )}
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
-        <div className="relative h-full flex flex-col items-center justify-end text-center p-8 text-foreground">
-          <div className="max-w-4xl mx-auto pb-12">
+      <section className="relative w-full h-[70vh] md:h-[90vh] bg-background">
+        <div className="relative h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
+          <div className="max-w-4xl mx-auto">
             <h1 className="font-headline text-5xl md:text-7xl font-black tracking-tight">
               Sua Oficina de Confiança para Todos os Modelos
             </h1>
