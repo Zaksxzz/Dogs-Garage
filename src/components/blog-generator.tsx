@@ -74,7 +74,7 @@ export function BlogGenerator() {
 
   return (
     <div className="max-w-4xl mx-auto">
-        <Card className="shadow-lg">
+        <Card>
             <CardContent className="p-8">
                 <Form {...form}>
                     <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
@@ -151,7 +151,7 @@ export function BlogGenerator() {
                         )}
                         />
                     </div>
-                    <Button type="submit" size="lg" disabled={isGenerating} className="w-full bg-accent text-accent-foreground hover:bg-accent/90">
+                    <Button type="submit" size="lg" disabled={isGenerating} className="w-full rounded-full font-bold bg-accent text-accent-foreground hover:bg-accent/90">
                         {isGenerating ? (
                         <>
                             <Loader2 className="mr-2 h-4 w-4 animate-spin" />

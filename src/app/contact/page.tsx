@@ -59,7 +59,7 @@ export default function ContactPage() {
   return (
     <div className="container mx-auto px-4 py-16 lg:py-24">
        <div className="text-center mb-12">
-        <h1 className="font-headline text-4xl md:text-5xl font-bold">
+        <h1 className="font-headline text-4xl md:text-5xl font-black">
           Entre em Contato
         </h1>
         <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -69,30 +69,30 @@ export default function ContactPage() {
 
       <div className="grid md:grid-cols-5 gap-12">
         <div className="md:col-span-2 space-y-8">
-            <Card>
+            <Card className="bg-secondary/30">
                 <CardHeader className="flex-row items-center gap-4">
                     <Mail className="w-8 h-8 text-primary"/>
                     <div>
-                        <CardTitle>Email</CardTitle>
+                        <CardTitle className="font-bold">Email</CardTitle>
                         <CardDescription>Para dúvidas e orçamentos</CardDescription>
                     </div>
                 </CardHeader>
                 <CardContent>
-                    <a href="mailto:contato@dogsgarage.com" className="text-primary hover:underline">
+                    <a href="mailto:contato@dogsgarage.com" className="text-primary hover:underline font-bold">
                         contato@dogsgarage.com
                     </a>
                 </CardContent>
             </Card>
-            <Card>
+            <Card className="bg-secondary/30">
                 <CardHeader className="flex-row items-center gap-4">
                     <Phone className="w-8 h-8 text-primary"/>
                     <div>
-                        <CardTitle>Telefone</CardTitle>
+                        <CardTitle className="font-bold">Telefone</CardTitle>
                         <CardDescription>Atendimento de seg. a sex.</CardDescription>
                     </div>
                 </CardHeader>
                 <CardContent>
-                    <a href="tel:+5511999998888" className="text-primary hover:underline">
+                    <a href="tel:+5511999998888" className="text-primary hover:underline font-bold">
                         +55 (11) 99999-8888
                     </a>
                 </CardContent>
@@ -100,9 +100,9 @@ export default function ContactPage() {
         </div>
 
         <div className="md:col-span-3">
-          <Card className="shadow-lg">
+          <Card className="bg-card">
             <CardHeader>
-              <CardTitle>Envie sua mensagem</CardTitle>
+              <CardTitle className="font-bold">Envie sua mensagem</CardTitle>
             </CardHeader>
             <CardContent>
               <Form {...form}>
@@ -163,7 +163,7 @@ export default function ContactPage() {
                       </FormItem>
                     )}
                   />
-                  <Button type="submit" size="lg" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground">
+                  <Button type="submit" size="lg" className="w-full rounded-full font-bold bg-accent hover:bg-accent/90 text-accent-foreground">
                     Enviar Mensagem
                   </Button>
                 </form>

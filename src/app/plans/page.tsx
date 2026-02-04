@@ -49,7 +49,7 @@ export default function PlansPage() {
   return (
     <div className="container mx-auto px-4 py-16 lg:py-24">
       <div className="text-center mb-12">
-        <h1 className="font-headline text-4xl md:text-5xl font-bold">
+        <h1 className="font-headline text-4xl md:text-5xl font-black">
           Planos e Preços
         </h1>
         <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -59,14 +59,14 @@ export default function PlansPage() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-start">
         {plans.map((plan) => (
-          <Card key={plan.name} className={`flex flex-col h-full shadow-lg ${plan.isPopular ? 'border-primary border-2 shadow-primary/20' : ''}`}>
+          <Card key={plan.name} className={`flex flex-col h-full ${plan.isPopular ? 'border-primary border-2 bg-secondary/30' : 'bg-card'}`}>
             {plan.isPopular && (
               <div className="bg-primary text-primary-foreground text-center py-1.5 text-sm font-bold rounded-t-lg">
                 Mais Popular
               </div>
             )}
             <CardHeader className="text-center">
-              <CardTitle className="font-headline text-2xl">{plan.name}</CardTitle>
+              <CardTitle className="font-headline text-2xl font-bold">{plan.name}</CardTitle>
               <CardDescription>{plan.description}</CardDescription>
             </CardHeader>
             <CardContent className="flex-grow">
@@ -74,17 +74,17 @@ export default function PlansPage() {
                 <span className="text-4xl font-bold">{plan.price}</span>
                 <span className="text-muted-foreground">/{plan.period}</span>
               </div>
-              <ul className="space-y-4">
+              <ul className="space-y-4 text-muted-foreground">
                 {plan.features.map((feature, index) => (
                   <li key={index} className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-green-600 mr-3" />
+                    <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
                     <span>{feature}</span>
                   </li>
                 ))}
               </ul>
             </CardContent>
             <CardFooter>
-              <Button asChild className={`w-full ${plan.isPopular ? 'bg-primary' : 'bg-accent text-accent-foreground hover:bg-accent/90'}`} size="lg">
+              <Button asChild className={`w-full rounded-full font-bold ${plan.isPopular ? 'bg-primary' : 'bg-accent text-accent-foreground hover:bg-accent/90'}`} size="lg">
                 <Link href="/contact">Contratar Plano</Link>
               </Button>
             </CardFooter>

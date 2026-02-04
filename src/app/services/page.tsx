@@ -44,7 +44,7 @@ export default function ServicesPage() {
         <div className="bg-background">
             <div className="container mx-auto px-4 py-16 lg:py-24">
                 <div className="text-center mb-16">
-                    <h1 className="font-headline text-4xl md:text-5xl font-bold">
+                    <h1 className="font-headline text-4xl md:text-5xl font-black">
                         Serviços para sua Máquina
                     </h1>
                     <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
@@ -58,8 +58,8 @@ export default function ServicesPage() {
                         const isReversed = index % 2 !== 0;
 
                         return (
-                            <div key={service.id} id={service.id} className="grid md:grid-cols-2 items-center gap-12">
-                                <div className={`relative aspect-[4/3] rounded-lg overflow-hidden shadow-xl group ${isReversed ? 'md:order-2' : ''}`}>
+                            <div key={service.id} id={service.id} className={`grid md:grid-cols-2 items-center gap-12 p-8 rounded-lg ${isReversed ? 'md:order-2 bg-transparent' : 'bg-secondary/30'}`}>
+                                <div className={`relative aspect-[4/3] rounded-lg overflow-hidden group ${isReversed ? 'md:order-2' : ''}`}>
                                     {image && (
                                         <Image
                                             src={image.imageUrl}
@@ -85,7 +85,7 @@ export default function ServicesPage() {
                                             </li>
                                         ))}
                                     </ul>
-                                    <Button asChild className="!mt-8" size="lg">
+                                    <Button asChild className="!mt-8 rounded-full font-bold" size="lg">
                                         <Link href="/contact">
                                             Solicitar Orçamento <ArrowRight className="ml-2 h-5 w-5" />
                                         </Link>

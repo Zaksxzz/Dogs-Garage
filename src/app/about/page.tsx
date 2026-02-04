@@ -9,15 +9,15 @@ export default function AboutPage() {
     <div className="container mx-auto px-4 py-16 lg:py-24">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-12">
-          <h1 className="font-headline text-4xl md:text-5xl font-bold">
+          <h1 className="font-headline text-4xl md:text-5xl font-black">
             Sobre Rafael Michelan
           </h1>
           <p className="mt-4 text-lg text-muted-foreground">
             A paixão e a expertise por trás da Dogs Garage.
-          p>
+          </p>
         </div>
 
-        <Card className="overflow-hidden shadow-lg">
+        <Card className="overflow-hidden bg-secondary/30">
           <div className="grid md:grid-cols-3">
             <div className="md:col-span-1 relative min-h-[400px] md:min-h-0">
               {rafaelImage && (
@@ -32,19 +32,19 @@ export default function AboutPage() {
             </div>
             <div className="md:col-span-2">
               <CardHeader>
-                <CardTitle className="font-headline text-3xl">Uma Vida Dedicada aos Motores</CardTitle>
+                <CardTitle className="font-headline text-3xl font-bold">Uma Vida Dedicada aos Motores</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-muted-foreground">
                 <p>
                   Rafael Michelan não é apenas um mecânico; ele é um verdadeiro entusiasta e estudioso da engenharia automotiva. Com mais de 15 anos de experiência, Rafael transformou seu amor por carros em uma carreira de sucesso, ajudando centenas de motoristas a manterem seus veículos em perfeito estado, com segurança e performance.
                 </p>
                 
-                <h3 className="font-headline text-xl text-foreground pt-4">Nossa Filosofia</h3>
+                <h3 className="font-headline text-xl text-foreground pt-4 font-bold">Nossa Filosofia</h3>
                 <p>
                   "Acredito que cada carro tem uma história e uma personalidade. Meu método de trabalho se baseia na transparência, na precisão e no uso de tecnologia de ponta. O objetivo não é apenas consertar problemas, mas construir uma relação de confiança com cada cliente, garantindo que seu carro receba o melhor cuidado possível."
                 </p>
 
-                <h3 className="font-headline text-xl text-foreground pt-4">Experiência e Qualificações</h3>
+                <h3 className="font-headline text-xl text-foreground pt-4 font-bold">Experiência e Qualificações</h3>
                 <ul className="list-disc list-inside space-y-2">
                   <li>Certificado em Mecânica Avançada e Diagnóstico Eletrônico.</li>
                   <li>Especialista em preparação de motores e customização.</li>

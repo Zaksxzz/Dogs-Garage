@@ -7,7 +7,7 @@ export default function BlogPage() {
     <div className="container mx-auto px-4 py-16 lg:py-24">
       <div className="max-w-3xl mx-auto text-center">
         <Bot className="w-16 h-16 mx-auto text-primary" />
-        <h1 className="font-headline text-4xl md:text-5xl font-bold mt-6">
+        <h1 className="font-headline text-4xl md:text-5xl font-black mt-6">
           Blog Inteligente da Dogs Garage
         </h1>
         <p className="mt-4 text-lg text-muted-foreground">
@@ -16,7 +16,7 @@ export default function BlogPage() {
         <p className="mt-4 text-lg text-muted-foreground">
           Use nossa ferramenta para gerar um post sobre o tópico de sua escolha!
         </p>
-        <Button asChild size="lg" className="mt-8 bg-accent hover:bg-accent/90 text-accent-foreground">
+        <Button asChild size="lg" className="mt-8 rounded-full font-bold bg-accent hover:bg-accent/90 text-accent-foreground">
           <Link href="/blog/generate">
             Gerar Post com IA <ArrowRight className="ml-2 h-5 w-5" />
           </Link>

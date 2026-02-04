@@ -83,7 +83,7 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative w-full h-[60vh] md:h-[80vh]">
+      <section className="relative w-full h-[70vh] md:h-[90vh]">
         {heroImage && (
           <Image
             src={heroImage.imageUrl}
@@ -94,23 +94,23 @@ export default function Home() {
             data-ai-hint={heroImage.imageHint}
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
         <div className="relative h-full flex flex-col items-center justify-end text-center p-8 text-foreground">
           <div className="max-w-4xl mx-auto pb-12">
-            <h1 className="font-headline text-4xl md:text-6xl font-bold tracking-tight">
+            <h1 className="font-headline text-5xl md:text-7xl font-black tracking-tight">
               Sua Oficina de Confiança para Todos os Modelos
             </h1>
-            <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto">
+            <p className="mt-6 text-lg md:text-xl max-w-2xl mx-auto text-muted-foreground">
               Na Dogs Garage, combinamos paixão e expertise para oferecer os
               melhores serviços para o seu carro.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
-              <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
+              <Button asChild size="lg" className="rounded-full font-bold bg-accent hover:bg-accent/90 text-accent-foreground">
                 <Link href="/services">
                   Nossos Serviços <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 hover:text-primary">
+              <Button asChild size="lg" variant="outline" className="rounded-full font-bold border-primary text-primary hover:bg-primary/10 hover:text-primary">
                 <Link href="/plans">
                   Conheça os Planos
                 </Link>
@@ -124,19 +124,19 @@ export default function Home() {
       <section id="services" className="py-16 lg:py-24 bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">
+            <h2 className="font-headline text-4xl md:text-5xl font-black">
               Nossos Serviços
             </h2>
-            <p className="mt-2 text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
               Tudo o que seu carro precisa para rodar com segurança e performance, em um só lugar.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {services.map((service) => (
-              <Card key={service.title} className="text-center shadow-lg hover:shadow-xl transition-shadow duration-300">
+              <Card key={service.title} className="text-left p-4 transition-colors hover:bg-secondary">
                 <CardHeader>
-                  <div className="flex justify-center mb-4">{service.icon}</div>
-                  <CardTitle className="font-headline">{service.title}</CardTitle>
+                  <div className="mb-4">{service.icon}</div>
+                  <CardTitle className="font-headline font-bold text-xl">{service.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-muted-foreground">{service.description}</p>
@@ -145,7 +145,7 @@ export default function Home() {
             ))}
           </div>
           <div className="text-center mt-12">
-              <Button asChild size="lg" variant="link" className="text-primary text-lg">
+              <Button asChild size="lg" variant="link" className="text-primary text-lg font-bold">
                   <Link href="/services">
                       Ver detalhes dos serviços <ArrowRight className="ml-2 h-5 w-5" />
                   </Link>
@@ -155,17 +155,17 @@ export default function Home() {
       </section>
       
       {/* About Section */}
-      <section id="about" className="py-16 lg:py-24">
+      <section id="about" className="py-16 lg:py-24 bg-secondary/30">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="order-2 md:order-1">
-              <h2 className="font-headline text-3xl md:text-4xl font-bold">
+              <h2 className="font-headline text-4xl md:text-5xl font-black">
                 Conheça o Especialista: Rafael Michelan
               </h2>
-              <p className="mt-4 text-lg text-muted-foreground">
+              <p className="mt-6 text-lg text-muted-foreground">
                 Com mais de 15 anos de experiência e uma paixão que transcende a profissão, Rafael Michelan é a alma da Dogs Garage. Sua abordagem combina técnica, transparência e um profundo conhecimento de mecânica para garantir que cada carro receba um tratamento de excelência.
               </p>
-              <Button asChild variant="link" className="mt-4 p-0 text-primary text-lg">
+              <Button asChild variant="link" className="mt-6 p-0 text-primary text-lg font-bold">
                 <Link href="/about">
                   Saiba mais sobre o Rafael <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
@@ -179,7 +179,7 @@ export default function Home() {
                      alt={rafaelImage.description}
                      width={320}
                      height={320}
-                     className="rounded-full object-cover shadow-2xl"
+                     className="rounded-full object-cover"
                      data-ai-hint={rafaelImage.imageHint}
                    />
                  </div>
@@ -193,10 +193,10 @@ export default function Home() {
       <section id="testimonials" className="py-16 lg:py-24 bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">
+            <h2 className="font-headline text-4xl md:text-5xl font-black">
               O que Nossos Clientes Dizem
             </h2>
-            <p className="mt-2 text-lg text-muted-foreground">
+            <p className="mt-4 text-lg text-muted-foreground">
               A confiança de quem acelera com a gente é nosso maior combustível.
             </p>
           </div>
@@ -211,9 +211,9 @@ export default function Home() {
               {testimonials.map((testimonial, index) => (
                 <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                   <div className="p-1 h-full">
-                    <Card className="flex flex-col justify-between h-full">
+                    <Card className="flex flex-col justify-between h-full bg-secondary/30">
                       <CardContent className="pt-6">
-                        <p className="italic">"{testimonial.text}"</p>
+                        <p className="italic text-muted-foreground">"{testimonial.text}"</p>
                       </CardContent>
                       <CardHeader className="flex-row items-center gap-4">
                         <Avatar>
@@ -229,24 +229,24 @@ export default function Home() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious />
-            <CarouselNext />
+            <CarouselPrevious className="border-0 hover:bg-secondary"/>
+            <CarouselNext className="border-0 hover:bg-secondary"/>
           </Carousel>
         </div>
       </section>
       
       {/* Gallery Preview */}
-      <section id="gallery-preview" className="py-16 lg:py-24">
+      <section id="gallery-preview" className="py-16 lg:py-24 bg-secondary/30">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold">
+          <h2 className="font-headline text-4xl md:text-5xl font-black">
             Nossos Projetos em Destaque
           </h2>
-          <p className="mt-2 text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
             Uma espiada em alguns dos carros que passaram por nossa garagem.
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
             {galleryImages.map((image) => (
-              <div key={image.id} className="relative aspect-square rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300">
+              <div key={image.id} className="relative aspect-square rounded-lg overflow-hidden">
                 <Image
                   src={image.imageUrl}
                   alt={image.description}
@@ -258,7 +258,7 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <Button asChild size="lg" variant="outline" className="mt-12 border-primary text-primary hover:bg-primary/10 hover:text-primary">
+          <Button asChild size="lg" variant="outline" className="mt-12 rounded-full font-bold border-primary text-primary hover:bg-primary/10 hover:text-primary">
             <Link href="/gallery">Ver Galeria Completa</Link>
           </Button>
         </div>

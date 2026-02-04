@@ -25,18 +25,18 @@ export function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 items-center justify-between">
+    <header className="sticky top-0 z-50 w-full bg-background/80 backdrop-blur">
+      <div className="container flex h-20 items-center justify-between">
         <Logo />
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-6">
+        <nav className="hidden md:flex items-center gap-8">
           {navLinks.map(({ href, label }) => (
             <Link
               key={href}
               href={href}
               className={cn(
-                'text-sm font-medium transition-colors hover:text-primary',
+                'text-sm font-bold transition-colors hover:text-primary',
                 pathname === href ? 'text-primary' : 'text-muted-foreground'
               )}
             >
@@ -70,7 +70,7 @@ export function Header() {
                       href={href}
                       onClick={() => setMenuOpen(false)}
                       className={cn(
-                        'text-lg font-medium transition-colors hover:text-primary',
+                        'text-lg font-bold transition-colors hover:text-primary',
                         pathname === href
                           ? 'text-primary'
                           : 'text-foreground'
