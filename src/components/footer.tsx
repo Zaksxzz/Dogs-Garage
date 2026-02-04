@@ -6,7 +6,6 @@ const navLinks = [
     { href: '/services', label: 'Serviços' },
     { href: '/plans', label: 'Planos' },
     { href: '/gallery', label: 'Galeria' },
-    { href: '/blog',label: 'Blog' },
     { href: '/contact', label: 'Contato' },
   ];
 
