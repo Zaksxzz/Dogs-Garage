@@ -89,6 +89,24 @@
       "description": "Um carro esportivo customizado em exibição.",
       "imageUrl": "https://images.unsplash.com/photo-1603584956184-fb4d5b0373e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdXN0b20lMjBjYXJ8ZW58MHx8fHwxNzcwMjQxMTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "custom car"
+    },
+    {
+      "id": "certificate-1",
+      "description": "Certificado em Polimento Técnico Avançado, garantindo as melhores técnicas para um acabamento perfeito.",
+      "imageUrl": "https://images.unsplash.com/photo-1684487788413-6565d1ecd892?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXIlMjBjZXJ0aWZpY2F0ZXxlbnwwfHx8fDE3NzAyNTI4OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car certificate"
+    },
+    {
+      "id": "certificate-2",
+      "description": "Certificação em Aplicação de Vitrificadores Cerâmicos, para uma proteção duradoura e brilho intenso.",
+      "imageUrl": "https://images.unsplash.com/photo-1584445584400-1a7cc5de77ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZXRhaWxpbmclMjBjZXJ0aWZpY2F0ZXxlbnwwfHx8fDE3NzAyNTI4OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "detailing certificate"
+    },
+    {
+      "id": "certificate-3",
+      "description": "Especialização em Higienização e Detalhamento Interno, focada em produtos e métodos de alta performance.",
+      "imageUrl": "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdXRvJTIwY2VydGlmaWNhdGV8ZW58MHx8fHwxNzcwMjUyODkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "auto certificate"
     }
   ]
 }

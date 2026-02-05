@@ -4,6 +4,7 @@ import { placeholderImages } from '@/lib/images';
 
 export default function AboutPage() {
   const rafaelImage = placeholderImages.find(p => p.id === 'rafael-michelan-full');
+  const certificates = placeholderImages.filter(p => p.id.startsWith('certificate-'));
 
   return (
     <div className="container mx-auto px-4 py-16 lg:py-24">
@@ -41,7 +42,7 @@ export default function AboutPage() {
                 
                 <h3 className="font-headline text-xl text-foreground pt-4 font-bold">Nossa Filosofia</h3>
                 <p>
-                  "Acredito que cuidar da estética de um carro é uma forma de arte. Meu método de trabalho se baseia na transparência, na precisão e no uso de produtos e tecnologia de ponta. O objetivo é ir além do esperado, construindo uma relação de confiança e garantindo que seu carro receba o melhor tratamento estético possível."
+                  "Acredito que cuidar da estética de um carro é uma forma de arte. Meu método de trabalho se baseia na transparência, na precisão и no uso de produtos e tecnologia de ponta. O objetivo é ir além do esperado, construindo uma relação de confiança e garantindo que seu carro receba o melhor tratamento estético possível."
                 </p>
 
                 <h3 className="font-headline text-xl text-foreground pt-4 font-bold">Experiência e Qualificações</h3>
@@ -58,6 +59,37 @@ export default function AboutPage() {
             </div>
           </div>
         </Card>
+      </div>
+
+      <div className="mt-16 lg:mt-24">
+        <div className="text-center mb-12">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold">
+            Qualificações e Certificados
+          </h2>
+          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+            Comprovação da nossa busca constante por excelência e conhecimento técnico.
+          </p>
+        </div>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          {certificates.map((cert) => (
+            <Card key={cert.id} className="overflow-hidden group">
+              <div className="relative aspect-[4/6] bg-muted">
+                <Image
+                  src={cert.imageUrl}
+                  alt={cert.description}
+                  fill
+                  className="object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  data-ai-hint={cert.imageHint}
+                />
+              </div>
+              <CardContent className="p-6">
+                <p className="text-sm text-muted-foreground">{cert.description}</p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
       </div>
     </div>
   );
