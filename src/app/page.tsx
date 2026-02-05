@@ -7,6 +7,7 @@ import {
   Car,
   Shield,
   type LucideIcon,
+  Cog,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
@@ -93,6 +94,32 @@ export default function Home() {
             className="absolute bg-accent/10 rounded-full blur-3xl opacity-40 animate-pulse -bottom-24 -right-24 w-96 h-96"
             style={{ animationDelay: '2s' }}
           ></div>
+          
+          {/* Floating Automotive Icons */}
+          <Wrench
+            className="absolute top-1/4 left-[15%] h-16 w-16 text-primary/10 animate-float"
+            style={{ animationDuration: '8s' }}
+          />
+          <Car
+            className="absolute top-1/2 right-[15%] h-24 w-24 text-primary/5 animate-float"
+            style={{ animationDuration: '12s', animationDelay: '2s' }}
+          />
+          <Cog
+            className="absolute bottom-1/4 left-[20%] h-20 w-20 text-primary/10 animate-float"
+            style={{ animationDuration: '10s' }}
+          />
+          <Wrench
+            className="absolute bottom-[30%] right-[10%] h-12 w-12 text-primary/10 animate-float transform -scale-x-100"
+            style={{ animationDuration: '9s', animationDelay: '1s' }}
+          />
+          <Car
+            className="absolute top-[15%] right-[40%] h-16 w-16 text-primary/5 animate-float"
+            style={{ animationDuration: '14s', animationDelay: '3s' }}
+          />
+          <Cog
+            className="absolute top-[60%] left-[45%] h-12 w-12 text-primary/10 animate-float"
+            style={{ animationDuration: '7s', animationDelay: '1s' }}
+          />
         </div>
         
         <div className="relative h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
