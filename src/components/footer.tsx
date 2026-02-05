@@ -5,6 +5,7 @@ const navLinks = [
     { href: '/about', label: 'Sobre' },
     { href: '/services', label: 'Serviços' },
     { href: '/contact', label: 'Contato' },
+    { href: '/location', label: 'Localização' },
   ];
 
 export function Footer() {
