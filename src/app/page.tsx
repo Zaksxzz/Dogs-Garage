@@ -131,7 +131,7 @@ export default function Home() {
         <div className="relative z-40 h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
           <div className="max-w-4xl mx-auto">
             <h1 className="font-headline text-5xl md:text-7xl font-black tracking-tight">
-              Sua Oficina de Confiança para Todos os Modelos
+              Sua oficina de Estética Automotiva Para Todos Os Modelos
             </h1>
             <p className="mt-6 text-lg md:text-xl max-w-2xl mx-auto text-muted-foreground">
               Na Dogs Garage, combinamos paixão e expertise para oferecer os
