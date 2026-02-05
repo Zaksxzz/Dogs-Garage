@@ -104,7 +104,7 @@ export default function Home() {
         
         <div className="relative z-30 h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
           <div className="max-w-4xl mx-auto">
-            <h1 className="font-headline text-4xl md:text-5xl font-black">
+            <h1 className="font-headline text-5xl md:text-6xl font-black">
               Sua oficina de Estética Automotiva Para Todos Os Modelos
             </h1>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
