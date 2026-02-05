@@ -89,27 +89,27 @@ export default function Home() {
       <section className="relative w-full h-[70vh] md:h-[90vh] bg-background overflow-hidden">
         <div className="absolute inset-0 -z-10">
           <Wrench
-            className="absolute top-1/4 left-[15%] h-16 w-16 text-red-500/20 animate-float"
+            className="absolute top-1/4 left-[15%] h-16 w-16 text-primary/20 animate-float"
             style={{ animationDuration: '8s' }}
           />
           <Car
-            className="absolute top-1/2 right-[15%] h-24 w-24 text-red-500/10 animate-float"
+            className="absolute top-1/2 right-[15%] h-24 w-24 text-primary/10 animate-float"
             style={{ animationDuration: '12s', animationDelay: '2s' }}
           />
           <Cog
-            className="absolute bottom-1/4 left-[20%] h-20 w-20 text-red-500/20 animate-float"
+            className="absolute bottom-1/4 left-[20%] h-20 w-20 text-primary/20 animate-float"
             style={{ animationDuration: '10s' }}
           />
           <Wrench
-            className="absolute bottom-[30%] right-[10%] h-12 w-12 text-red-500/20 animate-float transform -scale-x-100"
+            className="absolute bottom-[30%] right-[10%] h-12 w-12 text-primary/20 animate-float transform -scale-x-100"
             style={{ animationDuration: '9s', animationDelay: '1s' }}
           />
           <Car
-            className="absolute top-[15%] right-[40%] h-16 w-16 text-red-500/10 animate-float"
+            className="absolute top-[15%] right-[40%] h-16 w-16 text-primary/10 animate-float"
             style={{ animationDuration: '14s', animationDelay: '3s' }}
           />
           <Cog
-            className="absolute top-[60%] left-[45%] h-12 w-12 text-red-500/20 animate-float"
+            className="absolute top-[60%] left-[45%] h-12 w-12 text-primary/20 animate-float"
             style={{ animationDuration: '7s', animationDelay: '1s' }}
           />
         </div>
@@ -182,7 +182,7 @@ export default function Home() {
                 Conheça o Especialista: Rafael Michelan
               </h2>
               <p className="mt-6 text-lg text-muted-foreground">
-                Com mais de 15 anos de experiência e uma paixão que transcende a profissão, Rafael Michelan é a alma da Dogs Garage. Sua abordagem combina técnica, transparência e um profundo conhecimento de mecânica para garantir que cada carro receba um tratamento de excelência.
+                Com mais de 15 anos de experiência e uma paixão que transcende a profissão, Rafael Michelan é a alma da Dogs Garage. Sua abordagem combina técnica, transparência e um profundo conhecimento em estética automotiva para garantir que cada carro receba um tratamento de excelência.
               </p>
               <Button asChild variant="link" className="mt-6 p-0 text-primary text-lg font-bold">
                 <Link href="/about">
@@ -238,7 +238,7 @@ export default function Home() {
                             .map((_, i) => (
                               <Star
                                 key={i}
-                                className="h-5 w-5 text-yellow-400 fill-yellow-400"
+                                className="h-5 w-5 text-primary fill-primary"
                               />
                             ))}
                         </div>
