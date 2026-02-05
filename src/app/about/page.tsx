@@ -79,7 +79,7 @@ export default function AboutPage() {
                   src={cert.imageUrl}
                   alt={cert.description}
                   fill
-                  className="object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"
+                  className="object-contain transition-transform duration-300 ease-in-out group-hover:scale-105"
                   sizes="(max-width: 384px) 100vw, 384px"
                   data-ai-hint={cert.imageHint}
                 />
