@@ -60,8 +60,8 @@ const testimonials = [
     text: 'O pessoal da Dogs Garage é fera! Meu carro antigo estava com um problema no motor que ninguém resolvia. Eles não só acharam o defeito como deixaram o carro melhor que novo. Confiança total!',
   },
   {
-    name: 'Juliana Lima',
-    avatar: 'JL',
+    name: 'Giulia Michelan',
+    avatar: 'GM',
     image: 'https://picsum.photos/seed/avatar2/100/100',
     text: 'Levei meu carro para uma revisão antes de viajar e o atendimento foi impecável. Transparentes, rápidos e com um preço justo. Virei cliente fiel.',
   },
