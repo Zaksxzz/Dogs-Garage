@@ -94,7 +94,7 @@ export default function Home() {
                   src={heroImage.imageUrl}
                   alt={heroImage.description}
                   fill
-                  className="object-cover opacity-20"
+                  className="object-cover opacity-30"
                   data-ai-hint={heroImage.imageHint}
                   priority
               />
