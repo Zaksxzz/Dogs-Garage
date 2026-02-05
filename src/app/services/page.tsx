@@ -1,8 +1,9 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Wrench, Sparkles, CheckCircle, PaintRoller, ClipboardCheck } from 'lucide-react';
+import { Wrench, Sparkles, CheckCircle, PaintRoller, ClipboardCheck } from 'lucide-react';
 import Link from 'next/link';
 import { placeholderImages } from '@/lib/images';
+import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 
 const services = [
   {
@@ -52,14 +53,13 @@ export default function ServicesPage() {
                     </p>
                 </div>
 
-                <div className="space-y-20">
-                    {services.map((service, index) => {
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                    {services.map((service) => {
                         const image = placeholderImages.find(p => p.id === service.imageId);
-                        const isReversed = index % 2 !== 0;
 
                         return (
-                            <div key={service.id} id={service.id} className={`grid md:grid-cols-2 items-center gap-12 p-8 rounded-lg ${isReversed ? 'md:order-2 bg-transparent' : 'bg-secondary/30'}`}>
-                                <div className={`relative aspect-[4/3] rounded-lg overflow-hidden group ${isReversed ? 'md:order-2' : ''}`}>
+                            <Card key={service.id} id={service.id} className="flex flex-col h-full bg-secondary/30">
+                                <div className="relative aspect-video rounded-t-lg overflow-hidden group">
                                     {image && (
                                         <Image
                                             src={image.imageUrl}
@@ -71,27 +71,31 @@ export default function ServicesPage() {
                                         />
                                     )}
                                 </div>
-                                <div className={`space-y-4 ${isReversed ? 'md:order-1' : ''}`}>
+                                <CardHeader>
                                     <div className="flex items-center gap-4">
                                         {service.icon}
-                                        <h2 className="font-headline text-3xl font-bold">{service.title}</h2>
+                                        <CardTitle className="font-headline text-2xl font-bold">{service.title}</CardTitle>
                                     </div>
-                                    <p className="text-muted-foreground text-lg">{service.longDescription}</p>
+                                </CardHeader>
+                                <CardContent className="flex-grow space-y-4">
+                                    <p className="text-muted-foreground">{service.longDescription}</p>
                                     <ul className="space-y-3 pt-4">
                                         {service.features.map(feature => (
                                             <li key={feature} className="flex items-start gap-3">
-                                                <CheckCircle className="h-5 w-5 text-primary shrink-0 mt-1" />
+                                                <CheckCircle className="h-5 w-5 text-green-500 shrink-0 mt-1" />
                                                 <span className="text-muted-foreground">{feature}</span>
                                             </li>
                                         ))}
                                     </ul>
-                                    <Button asChild className="!mt-8 rounded-full font-bold" size="lg">
+                                </CardContent>
+                                <CardFooter>
+                                    <Button asChild className="w-full rounded-full font-bold bg-accent hover:bg-accent/90 text-accent-foreground" size="lg">
                                         <Link href="/contact">
-                                            Solicitar Orçamento <ArrowRight className="ml-2 h-5 w-5" />
+                                            Solicitar Orçamento
                                         </Link>
                                     </Button>
-                                </div>
-                            </div>
+                                </CardFooter>
+                            </Card>
                         );
                     })}
                 </div>
