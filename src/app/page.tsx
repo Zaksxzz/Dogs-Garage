@@ -66,8 +66,8 @@ const testimonials = [
     text: 'Levei meu carro para uma revisão antes de viajar e o atendimento foi impecável. Transparentes, rápidos e com um preço justo. Virei cliente fiel.',
   },
   {
-    name: 'Ricardo Souza',
-    avatar: 'RS',
+    name: 'Alessandra Arruda',
+    avatar: 'AA',
     image: 'https://picsum.photos/seed/avatar3/100/100',
     text: 'Fiz a pintura e funilaria do meu carro na Dogs Garage e o resultado ficou espetacular. O carro parece que acabou de sair da concessionária. Trabalho de artista!',
   },
@@ -140,7 +140,7 @@ export default function Home() {
       </section>
       
       {/* About Section */}
-      <section id="about" className="pt-16 pb-32 lg:pt-24 lg:pb-40 bg-secondary/30">
+      <section id="about" className="py-16 lg:py-32 bg-secondary/30">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="order-2 md:order-1">
