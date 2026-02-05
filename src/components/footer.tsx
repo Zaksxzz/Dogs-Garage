@@ -4,7 +4,6 @@ import { Logo } from './logo';
 const navLinks = [
     { href: '/about', label: 'Sobre' },
     { href: '/services', label: 'Serviços' },
-    { href: '/plans', label: 'Planos' },
     { href: '/contact', label: 'Contato' },
   ];
 

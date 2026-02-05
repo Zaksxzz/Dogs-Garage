@@ -95,11 +95,6 @@ export default function Home() {
                   Nossos Serviços <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="rounded-full font-bold border-primary text-primary hover:bg-primary/10 hover:text-primary">
-                <Link href="/plans">
-                  Conheça os Planos
-                </Link>
-              </Button>
             </div>
           </div>
         </div>
