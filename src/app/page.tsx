@@ -54,8 +54,8 @@ const services = [
 
 const testimonials = [
   {
-    name: 'Carlos Almeida',
-    avatar: 'CA',
+    name: 'Bruno Henrique',
+    avatar: 'BH',
     image: 'https://picsum.photos/seed/avatar1/100/100',
     text: 'O pessoal da Dogs Garage é fera! Meu carro antigo estava com um problema no motor que ninguém resolvia. Eles não só acharam o defeito como deixaram o carro melhor que novo. Confiança total!',
   },
