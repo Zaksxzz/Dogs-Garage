@@ -3,13 +3,13 @@
     {
       "id": "hero",
       "description": "Motor de um carro esportivo em destaque",
-      "imageUrl": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBlbmdpbmV8ZW58MHx8fHwxNzcwMDc5NDg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBlbmdpbmV8ZW58MHx8fHwxNzcwMDc5NDg3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "car engine"
     },
     {
       "id": "rafael-michelan",
       "description": "Retrato de Rafael Michelan, especialista em mecânica.",
-      "imageUrl": "https://images.unsplash.com/photo-1624395213043-fa2e123b2656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzAwNzk1MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1624395213043-fa2e123b2656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzAwNzk1MTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "man portrait"
     },
     {
@@ -21,55 +21,55 @@
     {
       "id": "gallery-1",
       "description": "Um carro clássico amarelo esportivo.",
-      "imageUrl": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbGFzc2ljJTIwY2FyfGVufDB8fHx8MTc3MDI0MDEwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbGFzc2ljJTIwY2FyfGVufDB8fHx8MTc3MDI0MDEwMHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "classic car"
     },
     {
       "id": "gallery-2",
       "description": "Detalhe de um motor de carro potente.",
-      "imageUrl": "https://images.unsplash.com/photo-1599432428839-819a3b6f2b68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBlbmdpbmV8ZW58MHx8fHwxNzcwMjQwMjAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1599432428839-819a3b6f2b68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBlbmdpbmV8ZW58MHx8fHwxNzcwMjQwMjAwfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "engine detail"
     },
     {
       "id": "gallery-3",
       "description": "Mecânico trocando o pneu de um carro.",
-      "imageUrl": "https://images.unsplash.com/photo-1631557813349-4a32398b9a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aXJlJTIwY2hhbmdlfGVufDB8fHx8MTc3MDI0MDMwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1631557813349-4a32398b9a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aXJlJTIwY2hhbmdlfGVufDB8fHx8MTc3MDI0MDMwMHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "tire change"
     },
     {
       "id": "gallery-4",
       "description": "Processo de pintura de um carro na cabine.",
-      "imageUrl": "https://images.unsplash.com/photo-1549295175-6a56e29a9a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBwYWludGluZ3xlbnwwfHx8fDE3NzAyNDA0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1549295175-6a56e29a9a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBwYWludGluZ3xlbnwwfHx8fDE3NzAyNDA0MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "car painting"
     },
     {
       "id": "gallery-5",
       "description": "Ferramentas de mecânico organizadas.",
-      "imageUrl": "https://images.unsplash.com/photo-1616762303531-15a20959f635?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWNoYW5pYyUyMHRvb2xzfGVufDB8fHx8MTc3MDI0MDUwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1616762303531-15a20959f635?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWNoYW5pYyUyMHRvb2xzfGVufDB8fHx8MTc3MDI0MDUwMHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "mechanic tools"
     },
     {
       "id": "gallery-6",
       "description": "Roda customizada em um carro esportivo.",
-      "imageUrl": "https://images.unsplash.com/photo-1617436289053-f72590204735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdXN0b20lMjB3aGVlbHxlbnwwfHx8fDE3NzAyNDA2MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1617436289053-f72590204735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdXN0b20lMjB3aGVlbHxlbnwwfHx8fDE3NzAyNDA2MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "custom wheel"
     },
     {
       "id": "gallery-7",
       "description": "Interior de couro de um carro de luxo.",
-      "imageUrl": "https://images.unsplash.com/photo-1563729329712-8430b1c09887?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzAyNDA3MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1563729329712-8430b1c09887?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzAyNDA3MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "car interior"
     },
     {
       "id": "gallery-8",
       "description": "Mecânico usando um tablet para diagnóstico de carro.",
-      "imageUrl": "https://images.unsplash.com/photo-1605513233519-d9f752445831?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBkaWFnbm9zdGljc3xlbnwwfHx8fDE3NzAyNDA4MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605513233519-d9f752445831?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBkaWFnbm9zdGljc3xlbnwwfHx8fDE3NzAyNDA4MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "car diagnostics"
     },
     {
       "id": "service-painting",
       "description": "Pintor profissional aplicando verniz em um carro.",
-      "imageUrl": "https://images.unsplash.com/photo-1549295175-6a56e29a9a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBwYWludGluZ3xlbnwwfHx8fDE3NzAyNDA0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1549295175-6a56e29a9a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBwYWludGluZ3xlbnwwfHx8fDE3NzAyNDA0MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "car painting"
     },
     {
@@ -93,13 +93,13 @@
     {
       "id": "certificate-1",
       "description": "Certificado em Polimento Técnico Avançado, garantindo as melhores técnicas para um acabamento perfeito.",
-      "imageUrl": "https://res.cloudinary.com/dkhpquobp/image/upload/v1770251540/653efe13-c737-47bb-a35a-48af3a066463_kwbh1r.png",
+      "imageUrl": "https://res.cloudinary.com/dkhpquobp/image/upload/v1770253843/Adobe_Express_-_file_emf60s.png",
       "imageHint": "car certificate"
     },
     {
       "id": "certificate-2",
       "description": "Certificação em Aplicação de Vitrificadores Cerâmicos, para uma proteção duradoura e brilho intenso.",
-      "imageUrl": "https://images.unsplash.com/photo-1584445584400-1a7cc5de77ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZXRhaWxpbmclMjBjZXJ0aWZpY2F0ZXxlbnwwfHx8fDE3NzAyNTI4OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1584445584400-1a7cc5de77ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZXRhaWxpbmclMjBjZXJ0aWZpY2F0ZXxlbnwwfHx8fDE3NzAyNTI4OTF8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "detailing certificate"
     },
     {
