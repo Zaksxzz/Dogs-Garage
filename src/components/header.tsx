@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 
 import { Logo } from '@/components/logo';
@@ -19,10 +19,40 @@ const navLinks = [
 
 export function Header() {
   const [isMenuOpen, setMenuOpen] = useState(false);
+  const [isHidden, setIsHidden] = useState(false);
+  const [lastScrollY, setLastScrollY] = useState(0);
   const pathname = usePathname();
 
+  useEffect(() => {
+    const controlNavbar = () => {
+      if (typeof window !== 'undefined') {
+        // Show navbar if scrolling up or at the top of the page
+        if (window.scrollY < lastScrollY || window.scrollY < 50) {
+          setIsHidden(false);
+        } else { // Hide navbar if scrolling down
+          setIsHidden(true);
+        }
+        setLastScrollY(window.scrollY);
+      }
+    };
+
+    if (typeof window !== 'undefined') {
+      window.addEventListener('scroll', controlNavbar);
+
+      // cleanup function
+      return () => {
+        window.removeEventListener('scroll', controlNavbar);
+      };
+    }
+  }, [lastScrollY]);
+
   return (
-    <header className="w-full border-b bg-background">
+    <header
+      className={cn(
+        'sticky top-0 w-full border-b bg-background z-50 transition-transform duration-300',
+        isHidden && '-translate-y-full'
+      )}
+    >
       <div className="container flex h-20 items-center justify-between">
         <Logo />
 
