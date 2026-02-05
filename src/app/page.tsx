@@ -133,10 +133,6 @@ export default function Home() {
             <h1 className="font-headline text-4xl md:text-6xl font-black tracking-tight">
               Sua oficina de Estética Automotiva Para Todos Os Modelos
             </h1>
-            <p className="mt-6 text-lg md:text-xl max-w-2xl mx-auto text-muted-foreground">
-              Na Dogs Garage, combinamos paixão e expertise para oferecer os
-              melhores serviços para o seu carro.
-            </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
               <Button asChild size="lg" className="rounded-full font-bold bg-accent hover:bg-accent/90 text-accent-foreground">
                 <Link href="/services">
