@@ -88,8 +88,8 @@ export default function Home() {
     <div className="flex flex-col">
       {/* Hero Section */}
       <section className="relative w-full h-[70vh] md:h-[90vh] bg-background overflow-hidden">
-        {heroImage && (
-            <div className="absolute inset-0 z-10">
+        <div className="absolute inset-0 z-0">
+          {heroImage && (
               <Image
                   src={heroImage.imageUrl}
                   alt={heroImage.description}
@@ -98,10 +98,10 @@ export default function Home() {
                   data-ai-hint={heroImage.imageHint}
                   priority
               />
-            </div>
-        )}
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent z-20"></div>
-        <div className="absolute inset-0 z-30">
+          )}
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent z-10"></div>
+        <div className="absolute inset-0 z-20">
           <Wrench
             className="absolute top-1/4 left-[15%] h-16 w-16 text-destructive/20 animate-float"
             style={{ animationDuration: '8s' }}
@@ -128,9 +128,9 @@ export default function Home() {
           />
         </div>
         
-        <div className="relative z-40 h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
+        <div className="relative z-30 h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
           <div className="max-w-4xl mx-auto">
-            <h1 className="font-headline text-5xl md:text-7xl font-black tracking-tight">
+            <h1 className="font-headline text-4xl md:text-6xl font-black tracking-tight">
               Sua oficina de Estética Automotiva Para Todos Os Modelos
             </h1>
             <p className="mt-6 text-lg md:text-xl max-w-2xl mx-auto text-muted-foreground">
