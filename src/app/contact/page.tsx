@@ -92,8 +92,8 @@ export default function ContactPage() {
                     </div>
                 </CardHeader>
                 <CardContent>
-                    <a href="tel:+5511999998888" className="text-primary hover:underline font-bold">
-                        +55 (11) 99999-8888
+                    <a href="tel:+5515997469523" className="text-primary hover:underline font-bold">
+                        +55 (15) 99746-9523
                     </a>
                 </CardContent>
             </Card>
