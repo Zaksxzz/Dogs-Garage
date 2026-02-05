@@ -82,11 +82,23 @@ const testimonials = [
 
 export default function Home() {
   const rafaelImage = placeholderImages.find((p) => p.id === 'rafael-michelan');
+  const heroImage = placeholderImages.find((p) => p.id === 'hero');
 
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
       <section className="relative w-full h-[70vh] md:h-[90vh] bg-background overflow-hidden">
+        {heroImage && (
+            <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                fill
+                className="object-cover opacity-20"
+                data-ai-hint={heroImage.imageHint}
+                priority
+            />
+        )}
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent z-0"></div>
         <div className="absolute inset-0 -z-10">
           <Wrench
             className="absolute top-1/4 left-[15%] h-16 w-16 text-primary/20 animate-float"
@@ -114,7 +126,7 @@ export default function Home() {
           />
         </div>
         
-        <div className="relative h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
+        <div className="relative z-10 h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
           <div className="max-w-4xl mx-auto">
             <h1 className="font-headline text-5xl md:text-7xl font-black tracking-tight">
               Sua Oficina de Confiança para Todos os Modelos
