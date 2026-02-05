@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "Traseira de um Audi RS5 em um fundo escuro.",
-      "imageUrl": "https://res.cloudinary.com/dkhpquobp/image/upload/v1770255639/13c45c15-1d9b-4f05-9682-d7335357d49e.png",
-      "imageHint": "audi rs5"
+      "description": "Porsche esportivo preto em uma estrada.",
+      "imageUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "porsche sportscar"
     },
     {
       "id": "rafael-michelan",

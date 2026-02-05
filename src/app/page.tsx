@@ -89,7 +89,7 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative w-full h-[70vh] md:h-[90vh] bg-background overflow-hidden">
         {heroImage && (
-            <div className="absolute inset-0 -z-10">
+            <div className="absolute inset-0 z-10">
               <Image
                   src={heroImage.imageUrl}
                   alt={heroImage.description}
@@ -100,35 +100,35 @@ export default function Home() {
               />
             </div>
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
-        <div className="absolute inset-0 -z-20">
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent z-20"></div>
+        <div className="absolute inset-0 z-30">
           <Wrench
-            className="absolute top-1/4 left-[15%] h-16 w-16 text-primary/20 animate-float"
+            className="absolute top-1/4 left-[15%] h-16 w-16 text-destructive/20 animate-float"
             style={{ animationDuration: '8s' }}
           />
           <Car
-            className="absolute top-1/2 right-[15%] h-24 w-24 text-primary/10 animate-float"
+            className="absolute top-1/2 right-[15%] h-24 w-24 text-destructive/10 animate-float"
             style={{ animationDuration: '12s', animationDelay: '2s' }}
           />
           <Cog
-            className="absolute bottom-1/4 left-[20%] h-20 w-20 text-primary/20 animate-float"
+            className="absolute bottom-1/4 left-[20%] h-20 w-20 text-destructive/20 animate-float"
             style={{ animationDuration: '10s' }}
           />
           <Wrench
-            className="absolute bottom-[30%] right-[10%] h-12 w-12 text-primary/20 animate-float transform -scale-x-100"
+            className="absolute bottom-[30%] right-[10%] h-12 w-12 text-destructive/20 animate-float transform -scale-x-100"
             style={{ animationDuration: '9s', animationDelay: '1s' }}
           />
           <Car
-            className="absolute top-[15%] right-[40%] h-16 w-16 text-primary/10 animate-float"
+            className="absolute top-[15%] right-[40%] h-16 w-16 text-destructive/10 animate-float"
             style={{ animationDuration: '14s', animationDelay: '3s' }}
           />
           <Cog
-            className="absolute top-[60%] left-[45%] h-12 w-12 text-primary/20 animate-float"
+            className="absolute top-[60%] left-[45%] h-12 w-12 text-destructive/20 animate-float"
             style={{ animationDuration: '7s', animationDelay: '1s' }}
           />
         </div>
         
-        <div className="relative z-10 h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
+        <div className="relative z-40 h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
           <div className="max-w-4xl mx-auto">
             <h1 className="font-headline text-5xl md:text-7xl font-black tracking-tight">
               Sua Oficina de Confiança para Todos os Modelos
