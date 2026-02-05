@@ -2,8 +2,8 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "Um Audi RS5 cinza com faróis acesos em um fundo escuro.",
-      "imageUrl": "https://images.unsplash.com/photo-1604200232982-b4e8c5383505?q=80&w=1920&auto=format&fit=crop",
+      "description": "Traseira de um Audi RS5 em um fundo escuro.",
+      "imageUrl": "https://res.cloudinary.com/dkhpquobp/image/upload/v1770255639/13c45c15-1d9b-4f05-9682-d7335357d49e.png",
       "imageHint": "audi rs5"
     },
     {
@@ -69,13 +69,13 @@
     {
       "id": "service-painting",
       "description": "Pintor profissional aplicando verniz em um carro.",
-      "imageUrl": "https://images.unsplash.com/photo-1549295175-6a56e29a9a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBwYWludGluZ3xlbnwwfHx8fDE3NzAyNDA0MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1549295175-6a56e29a9a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBwYWludGluZ3xlbnwwfHx8fDE3NzAyNDA0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "car painting"
     },
     {
       "id": "service-engine",
       "description": "Mecânico trabalhando em um motor complexo.",
-      "imageUrl": "https://images.unsplash.com/photo-1487754180456-0e6d34a2c046?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBlbmdpbmUlMjByZXBhaXJ8ZW58MHx8fHwxNzcwMjQwOTAwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1487754180456-0e6d34a2c046?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBlbmdpbmUlMjByZXBhaXJ8ZW58MHx8fHwxNzcwMjQwOTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "engine repair"
     },
     {
@@ -105,7 +105,7 @@
     {
       "id": "certificate-3",
       "description": "Especialização em Higienização e Detalhamento Interno, focada em produtos e métodos de alta performance.",
-      "imageUrl": "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdXRvJTIwY2VydGlmaWNhdGV8ZW58MHx8fHwxNzcwMjUyODkxfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdXRvJTIwY2VydGlmaWNhdGV8ZW58MHx8fHwxNzcwMjUyODkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "auto certificate"
     }
   ]
