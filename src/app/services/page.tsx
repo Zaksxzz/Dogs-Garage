@@ -1,7 +1,12 @@
+'use client';
+
+import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
-import { Sparkles, Wind, Shield, Droplets, CheckCircle, type LucideIcon } from 'lucide-react';
+import { Sparkles, Wind, Shield, Droplets, CheckCircle, Cog, type LucideIcon } from 'lucide-react';
 import Link from 'next/link';
+import { Checkbox } from '@/components/ui/checkbox';
+import { Label } from '@/components/ui/label';
 
 type Service = {
     id: string;
@@ -43,6 +48,16 @@ const services: Service[] = [
 ];
 
 export default function ServicesPage() {
+  const [selectedServices, setSelectedServices] = useState<string[]>([]);
+
+  const handleServiceToggle = (serviceId: string) => {
+    setSelectedServices(prev =>
+      prev.includes(serviceId)
+        ? prev.filter(id => id !== serviceId)
+        : [...prev, serviceId]
+    );
+  };
+
   return (
     <div className="container mx-auto px-4 py-16 lg:py-24">
       <div className="text-center mb-12">
@@ -85,6 +100,42 @@ export default function ServicesPage() {
           );
         })}
       </div>
+
+      <div className="mt-16">
+        <Card className="bg-card border-primary border-2 shadow-lg">
+            <CardHeader className="text-center">
+                <div className="mx-auto bg-primary/10 p-4 rounded-full w-fit">
+                    <Cog className="w-10 h-10 text-primary" />
+                </div>
+                <CardTitle className="font-headline text-3xl font-bold pt-4">Plano Personalizado</CardTitle>
+                <CardDescription>Monte o pacote de serviços ideal para o seu carro. Selecione as opções abaixo.</CardDescription>
+            </CardHeader>
+            <CardContent>
+                <div className="max-w-2xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">
+                    {services.map(service => (
+                        <div key={service.id} className="flex items-center space-x-3 p-3 rounded-lg hover:bg-secondary/50 transition-colors">
+                            <Checkbox
+                                id={`custom-${service.id}`}
+                                onCheckedChange={() => handleServiceToggle(service.id)}
+                                checked={selectedServices.includes(service.id)}
+                                className="h-5 w-5"
+                            />
+                            <Label htmlFor={`custom-${service.id}`} className="text-base font-medium cursor-pointer flex-1">
+                                {service.title}
+                            </Label>
+                        </div>
+                    ))}
+                </div>
+            </CardContent>
+            <CardFooter className="flex-col gap-4 pt-6">
+                <Button asChild className={'w-full max-w-md rounded-full font-bold bg-primary'} size="lg" disabled={selectedServices.length === 0}>
+                    <Link href="/contact">Contratar Serviços Selecionados</Link>
+                </Button>
+                {selectedServices.length === 0 && <p className="text-sm text-muted-foreground">Selecione pelo menos um serviço.</p>}
+            </CardFooter>
+        </Card>
+      </div>
+
     </div>
   );
 }
