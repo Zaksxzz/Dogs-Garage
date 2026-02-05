@@ -10,6 +10,7 @@ import {
   Sparkles,
   Wind,
   Droplets,
+  Star,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
@@ -63,19 +64,19 @@ const testimonials = [
     name: 'Bruno Henrique',
     avatar: 'BH',
     image: 'https://picsum.photos/seed/avatar1/100/100',
-    text: 'O pessoal da Dogs Garage é fera! Meu carro antigo estava com um problema no motor que ninguém resolvia. Eles não só acharam o defeito como deixaram o carro melhor que novo. Confiança total!',
+    text: 'Fiz o polimento técnico na Dogs Garage e o resultado foi surreal. Meu carro, que estava com a pintura gasta, agora brilha como se fosse zero km. Serviço impecável!',
   },
   {
     name: 'Giulia Michelan',
     avatar: 'GM',
     image: 'https://picsum.photos/seed/avatar2/100/100',
-    text: 'Levei meu carro para uma revisão antes de viajar e o atendimento foi impecável. Transparentes, rápidos e com um preço justo. Virei cliente fiel.',
+    text: 'A higienização interna que fizeram no meu carro foi transformadora. Tiraram manchas que eu achava impossíveis e o cheiro de novo voltou. Atendimento nota 10!',
   },
   {
     name: 'Alessandra Arruda',
     avatar: 'AA',
     image: 'https://picsum.photos/seed/avatar3/100/100',
-    text: 'Fiz a pintura e funilaria do meu carro na Dogs Garage e o resultado ficou espetacular. O carro parece que acabou de sair da concessionária. Trabalho de artista!',
+    text: 'Optei pela vitrificação da pintura e não me arrependo. A lataria está protegida e com um brilho incrível. A água bate e escorre, facilitando muito a limpeza. Recomendo demais!',
   },
 ];
 
@@ -87,35 +88,28 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative w-full h-[70vh] md:h-[90vh] bg-background overflow-hidden">
         <div className="absolute inset-0 -z-10">
-          <div className="absolute bg-primary/10 rounded-full blur-3xl opacity-40 animate-pulse -top-24 -left-24 w-96 h-96"></div>
-          <div 
-            className="absolute bg-accent/10 rounded-full blur-3xl opacity-40 animate-pulse -bottom-24 -right-24 w-96 h-96"
-            style={{ animationDelay: '2s' }}
-          ></div>
-          
-          {/* Floating Automotive Icons */}
           <Wrench
-            className="absolute top-1/4 left-[15%] h-16 w-16 text-primary/10 animate-float"
+            className="absolute top-1/4 left-[15%] h-16 w-16 text-red-500/20 animate-float"
             style={{ animationDuration: '8s' }}
           />
           <Car
-            className="absolute top-1/2 right-[15%] h-24 w-24 text-primary/5 animate-float"
+            className="absolute top-1/2 right-[15%] h-24 w-24 text-red-500/10 animate-float"
             style={{ animationDuration: '12s', animationDelay: '2s' }}
           />
           <Cog
-            className="absolute bottom-1/4 left-[20%] h-20 w-20 text-primary/10 animate-float"
+            className="absolute bottom-1/4 left-[20%] h-20 w-20 text-red-500/20 animate-float"
             style={{ animationDuration: '10s' }}
           />
           <Wrench
-            className="absolute bottom-[30%] right-[10%] h-12 w-12 text-primary/10 animate-float transform -scale-x-100"
+            className="absolute bottom-[30%] right-[10%] h-12 w-12 text-red-500/20 animate-float transform -scale-x-100"
             style={{ animationDuration: '9s', animationDelay: '1s' }}
           />
           <Car
-            className="absolute top-[15%] right-[40%] h-16 w-16 text-primary/5 animate-float"
+            className="absolute top-[15%] right-[40%] h-16 w-16 text-red-500/10 animate-float"
             style={{ animationDuration: '14s', animationDelay: '3s' }}
           />
           <Cog
-            className="absolute top-[60%] left-[45%] h-12 w-12 text-primary/10 animate-float"
+            className="absolute top-[60%] left-[45%] h-12 w-12 text-red-500/20 animate-float"
             style={{ animationDuration: '7s', animationDelay: '1s' }}
           />
         </div>
@@ -238,15 +232,32 @@ export default function Home() {
                   <div className="p-1 h-full">
                     <Card className="flex flex-col justify-between h-full bg-secondary/30">
                       <CardContent className="pt-6">
-                        <p className="italic text-muted-foreground">"{testimonial.text}"</p>
+                        <div className="flex items-center gap-0.5 mb-2">
+                          {Array(5)
+                            .fill(0)
+                            .map((_, i) => (
+                              <Star
+                                key={i}
+                                className="h-5 w-5 text-yellow-400 fill-yellow-400"
+                              />
+                            ))}
+                        </div>
+                        <p className="italic text-muted-foreground">
+                          "{testimonial.text}"
+                        </p>
                       </CardContent>
                       <CardHeader className="flex-row items-center gap-4">
                         <Avatar>
-                          <AvatarImage src={testimonial.image} alt={testimonial.name} />
+                          <AvatarImage
+                            src={testimonial.image}
+                            alt={testimonial.name}
+                          />
                           <AvatarFallback>{testimonial.avatar}</AvatarFallback>
                         </Avatar>
                         <div>
-                          <CardTitle className="text-base font-bold">{testimonial.name}</CardTitle>
+                          <CardTitle className="text-base font-bold">
+                            {testimonial.name}
+                          </CardTitle>
                         </div>
                       </CardHeader>
                     </Card>
