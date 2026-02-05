@@ -89,17 +89,19 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative w-full h-[70vh] md:h-[90vh] bg-background overflow-hidden">
         {heroImage && (
-            <Image
-                src={heroImage.imageUrl}
-                alt={heroImage.description}
-                fill
-                className="object-cover opacity-20"
-                data-ai-hint={heroImage.imageHint}
-                priority
-            />
+            <div className="absolute inset-0 -z-10">
+              <Image
+                  src={heroImage.imageUrl}
+                  alt={heroImage.description}
+                  fill
+                  className="object-cover opacity-20"
+                  data-ai-hint={heroImage.imageHint}
+                  priority
+              />
+            </div>
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent z-0"></div>
-        <div className="absolute inset-0 -z-10">
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+        <div className="absolute inset-0 -z-20">
           <Wrench
             className="absolute top-1/4 left-[15%] h-16 w-16 text-primary/20 animate-float"
             style={{ animationDuration: '8s' }}
@@ -250,7 +252,7 @@ export default function Home() {
                             .map((_, i) => (
                               <Star
                                 key={i}
-                                className="h-5 w-5 text-primary fill-primary"
+                                className="h-5 w-5 text-destructive fill-destructive"
                               />
                             ))}
                         </div>
