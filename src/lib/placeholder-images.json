@@ -14,9 +14,9 @@
     },
     {
       "id": "rafael-michelan-full",
-      "description": "Rafael Michelan trabalhando no motor de um carro.",
-      "imageUrl": "https://images.unsplash.com/photo-1621926901904-83a33bf553f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWNoYW5pYyUyMHdvcmtpbmd8ZW58MHx8fHwxNzcwMjQwMTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "mechanic working"
+      "description": "Retrato de Rafael Michelan em sua oficina.",
+      "imageUrl": "https://res.cloudinary.com/dkhpquobp/image/upload/v1770170951/5ffcd291-2c8f-4531-a7db-80909108cfaf.png",
+      "imageHint": "mechanic portrait"
     },
     {
       "id": "gallery-1",
@@ -63,7 +63,7 @@
     {
       "id": "gallery-8",
       "description": "Mecânico usando um tablet para diagnóstico de carro.",
-      "imageUrl": "https://images.unsplash.com/photo-1605513233519-d9f752445831?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBkaWFnbm9zdGljc3xlbnwwfHx8fDE3NzAyNDA4MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605513233519-d9f752445831?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBkaWFnbm9zdGljc3xlbnwwfHx8fDE3NzAyNDA4MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "car diagnostics"
     },
     {
@@ -75,7 +75,7 @@
     {
       "id": "service-engine",
       "description": "Mecânico trabalhando em um motor complexo.",
-      "imageUrl": "https://images.unsplash.com/photo-1487754180456-0e6d34a2c046?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBlbmdpbmUlMjByZXBhaXJ8ZW58MHx8fHwxNzcwMjQwOTAwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1487754180456-0e6d34a2c046?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBlbmdpbmUlMjByZXBhaXJ8ZW58MHx8fHwxNzcwMjQwOTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "engine repair"
     },
     {
