@@ -78,8 +78,8 @@ export default function ContactPage() {
                     </div>
                 </CardHeader>
                 <CardContent>
-                    <a href="mailto:contato@dogsgarage.com" className="text-primary hover:underline font-bold">
-                        contato@dogsgarage.com
+                    <a href="mailto:RafaelMichelanDG@gmail.com" className="text-primary hover:underline font-bold">
+                        RafaelMichelanDG@gmail.com
                     </a>
                 </CardContent>
             </Card>
