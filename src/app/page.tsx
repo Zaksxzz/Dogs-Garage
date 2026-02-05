@@ -79,7 +79,15 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative w-full h-[70vh] md:h-[90vh] bg-background">
+      <section className="relative w-full h-[70vh] md:h-[90vh] bg-background overflow-hidden">
+        <div className="absolute inset-0 -z-10">
+          <div className="absolute bg-primary/10 rounded-full blur-3xl opacity-40 animate-pulse -top-24 -left-24 w-96 h-96"></div>
+          <div 
+            className="absolute bg-accent/10 rounded-full blur-3xl opacity-40 animate-pulse -bottom-24 -right-24 w-96 h-96"
+            style={{ animationDelay: '2s' }}
+          ></div>
+        </div>
+        
         <div className="relative h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
           <div className="max-w-4xl mx-auto">
             <h1 className="font-headline text-5xl md:text-7xl font-black tracking-tight">
