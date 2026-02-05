@@ -3,11 +3,13 @@ import Link from 'next/link';
 import {
   ArrowRight,
   Wrench,
-  Gauge,
   Car,
   Shield,
   type LucideIcon,
   Cog,
+  Sparkles,
+  Wind,
+  Droplets,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
@@ -35,28 +37,24 @@ type Service = {
 
 const services: Service[] = [
   {
-    icon: Wrench,
-    title: 'Mecânica Geral',
-    description:
-      'Diagnóstico e reparo de motores, freios, suspensão e mais, com peças de alta qualidade.',
+    icon: Sparkles,
+    title: 'Polimento Técnico',
+    description: 'Restaure o brilho e a intensidade da cor do seu veículo, removendo imperfeições e riscos.',
   },
   {
-    icon: Gauge,
-    title: 'Performance',
-    description:
-      'Extraia o máximo do seu carro com nossos serviços de preparação e customização.',
-  },
-  {
-    icon: Car,
-    title: 'Funilaria e Pintura',
-    description:
-      'Recuperação de lataria e pintura com acabamento impecável para seu carro parecer novo.',
+    icon: Wind,
+    title: 'Higienização Interna',
+    description: 'Limpeza detalhada de estofados, carpetes e painéis para um ambiente livre de odores e bactérias.',
   },
   {
     icon: Shield,
-    title: 'Revisão Preventiva',
-    description:
-      'Garanta a segurança e a durabilidade do seu veículo com nossos check-ups completos.',
+    title: 'Vitrificação de Pintura',
+    description: 'Crie uma camada de proteção duradoura contra raios UV, arranhões e agentes externos.',
+  },
+  {
+    icon: Droplets,
+    title: 'Lavagem Técnica',
+    description: 'Cuidado detalhado que limpa cada parte do seu carro sem agredir a pintura, usando produtos específicos.',
   },
 ];
 
