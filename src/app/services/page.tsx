@@ -134,22 +134,17 @@ export default function ServicesPage() {
                                 checked={selectedServices.includes(service.id)}
                                 className="h-5 w-5"
                             />
-                             <Label htmlFor={`custom-${service.id}`} className="text-base font-medium cursor-pointer flex-1 flex justify-between items-center">
+                             <Label htmlFor={`custom-${service.id}`} className="text-base font-medium cursor-pointer flex-1">
                                 <span>{service.title}</span>
-                                <span className="text-sm font-bold text-primary">
-                                    {new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(service.price)}
-                                </span>
                             </Label>
                         </div>
                     ))}
                 </div>
             </CardContent>
             <CardFooter className="flex-col gap-4 pt-6">
-                {selectedServices.length > 0 && (
-                    <div className="text-lg font-bold">
-                        Total: <span className="text-primary">{new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(total)}</span>
-                    </div>
-                )}
+                <div className="text-lg font-bold">
+                    Total: <span className="text-primary">{new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(total)}</span>
+                </div>
                 <Button asChild className={'w-full max-w-md rounded-full font-bold bg-primary'} size="lg" disabled={selectedServices.length === 0}>
                     <Link href="/contact">Contratar Serviços Selecionados</Link>
                 </Button>
