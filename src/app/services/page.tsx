@@ -14,6 +14,7 @@ type Service = {
     title: string;
     description: string;
     features: string[];
+    price: number;
 }
 
 const services: Service[] = [
@@ -23,6 +24,7 @@ const services: Service[] = [
     title: 'Polimento Técnico',
     description: 'Restaure o brilho e a intensidade da cor do seu veículo. Removemos imperfeições, riscos superficiais e hologramas, resultando em um acabamento espelhado e profundo.',
     features: ['Remoção de arranhões e redemoinhos', 'Restauração do brilho original', 'Aplicação de selantes e ceras', 'Acabamento de alto nível'],
+    price: 670.00,
   },
   {
     id: 'higienizacao',
@@ -30,6 +32,7 @@ const services: Service[] = [
     title: 'Higienização Interna',
     description: 'Um ambiente interno limpo e livre de odores. Realizamos uma limpeza detalhada de estofados, carpetes, painéis e dutos de ar, eliminando ácaros, fungos e bactérias.',
     features: ['Limpeza profunda de bancos e carpetes', 'Eliminação de odores e manchas', 'Higienização do ar-condicionado', 'Proteção de plásticos e couro'],
+    price: 429.00,
   },
   {
     id: 'vitrificacao',
@@ -37,6 +40,7 @@ const services: Service[] = [
     title: 'Vitrificação de Pintura',
     description: 'Proteção de longa duração para a pintura. A vitrificação cria uma camada que protege contra raios UV, seiva de árvores, fezes de pássaros e pequenos arranhões.',
     features: ['Proteção cerâmica de até 3 anos', 'Brilho intenso e efeito hidrofóbico', 'Resistência a riscos e químicos', 'Facilidade na limpeza diária'],
+    price: 899.00,
   },
   {
     id: 'lavagem-tecnica',
@@ -44,6 +48,7 @@ const services: Service[] = [
     title: 'Lavagem Técnica',
     description: 'Mais que uma simples lavagem, um cuidado detalhado. Utilizamos técnicas e produtos específicos para limpar cada parte do seu carro sem agredir a pintura.',
     features: ['Lavagem detalhada da carroceria', 'Limpeza de rodas e caixas de roda', 'Aspiração interna completa', 'Acabamento com cera rápida'],
+    price: 339.00,
   },
 ];
 
@@ -57,6 +62,12 @@ export default function ServicesPage() {
         : [...prev, serviceId]
     );
   };
+
+  const total = selectedServices.reduce((acc, serviceId) => {
+    const service = services.find(s => s.id === serviceId);
+    return acc + (service?.price || 0);
+  }, 0);
+
 
   return (
     <div className="container mx-auto px-4 py-16 lg:py-24">
@@ -79,6 +90,9 @@ export default function ServicesPage() {
                       <Icon className="w-10 h-10 text-primary" />
                   </div>
                 <CardTitle className="font-headline text-2xl font-bold pt-4">{service.title}</CardTitle>
+                <p className="text-2xl font-bold text-primary">
+                    {new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(service.price)}
+                </p>
                 <CardDescription>{service.description}</CardDescription>
               </CardHeader>
               <CardContent className="flex-grow">
@@ -120,14 +134,22 @@ export default function ServicesPage() {
                                 checked={selectedServices.includes(service.id)}
                                 className="h-5 w-5"
                             />
-                            <Label htmlFor={`custom-${service.id}`} className="text-base font-medium cursor-pointer flex-1">
-                                {service.title}
+                             <Label htmlFor={`custom-${service.id}`} className="text-base font-medium cursor-pointer flex-1 flex justify-between items-center">
+                                <span>{service.title}</span>
+                                <span className="text-sm font-bold text-primary">
+                                    {new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(service.price)}
+                                </span>
                             </Label>
                         </div>
                     ))}
                 </div>
             </CardContent>
             <CardFooter className="flex-col gap-4 pt-6">
+                {selectedServices.length > 0 && (
+                    <div className="text-lg font-bold">
+                        Total: <span className="text-primary">{new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(total)}</span>
+                    </div>
+                )}
                 <Button asChild className={'w-full max-w-md rounded-full font-bold bg-primary'} size="lg" disabled={selectedServices.length === 0}>
                     <Link href="/contact">Contratar Serviços Selecionados</Link>
                 </Button>
