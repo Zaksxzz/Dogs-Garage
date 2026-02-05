@@ -27,25 +27,25 @@ import { placeholderImages } from '@/lib/images';
 
 const services = [
   {
-    icon: <Wrench className="w-8 h-8 text-primary" />,
+    icon: Wrench,
     title: 'Mecânica Geral',
     description:
       'Diagnóstico e reparo de motores, freios, suspensão e mais, com peças de alta qualidade.',
   },
   {
-    icon: <Gauge className="w-8 h-8 text-primary" />,
+    icon: Gauge,
     title: 'Performance',
     description:
       'Extraia o máximo do seu carro com nossos serviços de preparação e customização.',
   },
   {
-    icon: <Car className="w-8 h-8 text-primary" />,
+    icon: Car,
     title: 'Funilaria e Pintura',
     description:
       'Recuperação de lataria e pintura com acabamento impecável para seu carro parecer novo.',
   },
   {
-    icon: <Shield className="w-8 h-8 text-primary" />,
+    icon: Shield,
     title: 'Revisão Preventiva',
     description:
       'Garanta a segurança e a durabilidade do seu veículo com nossos check-ups completos.',
@@ -117,17 +117,22 @@ export default function Home() {
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {services.map((service) => (
-              <Card key={service.title} className="text-left p-4 transition-colors hover:bg-secondary">
-                <CardHeader>
-                  <div className="mb-4">{service.icon}</div>
-                  <CardTitle className="font-headline font-bold text-xl">{service.title}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-muted-foreground">{service.description}</p>
-                </CardContent>
-              </Card>
-            ))}
+            {services.map((service) => {
+              const Icon = service.icon;
+              return (
+                <Card key={service.title} className="text-left p-4 transition-colors hover:bg-secondary">
+                  <CardHeader>
+                    <div className="mb-4">
+                      <Icon className="w-8 h-8 text-primary" />
+                    </div>
+                    <CardTitle className="font-headline font-bold text-xl">{service.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-muted-foreground">{service.description}</p>
+                  </CardContent>
+                </Card>
+              );
+            })}
           </div>
           <div className="text-center mt-12">
               <Button asChild size="lg" variant="link" className="text-primary text-lg font-bold">
