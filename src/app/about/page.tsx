@@ -42,7 +42,7 @@ export default function AboutPage() {
                 
                 <h3 className="font-headline text-xl text-foreground pt-4 font-bold">Nossa Filosofia</h3>
                 <p>
-                  "Acredito que cuidar da estética de um carro é uma forma de arte. Meu método de trabalho se baseia na transparência, na precisão и no uso de produtos e tecnologia de ponta. O objetivo é ir além do esperado, construindo uma relação de confiança e garantindo que seu carro receba o melhor tratamento estético possível."
+                  "Acredito que cuidar da estética de um carro é uma forma de arte. Meu método de trabalho se baseia na transparência, na precisão e no uso de produtos e tecnologia de ponta. O objetivo é ir além do esperado, construindo uma relação de confiança e garantindo que seu carro receba o melhor tratamento estético possível."
                 </p>
 
                 <h3 className="font-headline text-xl text-foreground pt-4 font-bold">Experiência e Qualificações</h3>
@@ -64,7 +64,7 @@ export default function AboutPage() {
       <div className="mt-16 lg:mt-24">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-bold">
-            Qualificações e Certificados
+            Certificados Oficiais
           </h2>
           <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
             Comprovação da nossa busca constante por excelência e conhecimento técnico.
