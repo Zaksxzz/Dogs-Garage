@@ -32,27 +32,27 @@ export default function AboutPage() {
             </div>
             <div className="md:col-span-2">
               <CardHeader>
-                <CardTitle className="font-headline text-3xl font-bold">Uma Vida Dedicada aos Motores</CardTitle>
+                <CardTitle className="font-headline text-3xl font-bold">Uma Vida Dedicada aos Detalhes</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-muted-foreground">
                 <p>
-                  Rafael Michelan não é apenas um mecânico; ele é um verdadeiro entusiasta e estudioso da engenharia automotiva. Com mais de 15 anos de experiência, Rafael transformou seu amor por carros em uma carreira de sucesso, ajudando centenas de motoristas a manterem seus veículos em perfeito estado, com segurança e performance.
+                  Rafael Michelan é mais que um entusiasta de carros; ele é um especialista em estética automotiva, dedicado a realçar a beleza de cada veículo. Com mais de 15 anos de experiência, Rafael transformou sua paixão em uma arte, ajudando motoristas a terem carros com aparência impecável, valorizando cada detalhe.
                 </p>
                 
                 <h3 className="font-headline text-xl text-foreground pt-4 font-bold">Nossa Filosofia</h3>
                 <p>
-                  "Acredito que cada carro tem uma história e uma personalidade. Meu método de trabalho se baseia na transparência, na precisão e no uso de tecnologia de ponta. O objetivo não é apenas consertar problemas, mas construir uma relação de confiança com cada cliente, garantindo que seu carro receba o melhor cuidado possível."
+                  "Acredito que cuidar da estética de um carro é uma forma de arte. Meu método de trabalho se baseia na transparência, na precisão e no uso de produtos e tecnologia de ponta. O objetivo é ir além do esperado, construindo uma relação de confiança e garantindo que seu carro receba o melhor tratamento estético possível."
                 </p>
 
                 <h3 className="font-headline text-xl text-foreground pt-4 font-bold">Experiência e Qualificações</h3>
                 <ul className="list-disc list-inside space-y-2">
-                  <li>Certificado em Mecânica Avançada e Diagnóstico Eletrônico.</li>
-                  <li>Especialista em preparação de motores e customização.</li>
-                  <li>Mais de 15 anos de experiência prática em oficinas e equipes de corrida.</li>
-                  <li>Participante ativo de feiras e workshops internacionais sobre tecnologia automotiva.</li>
+                  <li>Especialista em Polimento Técnico e Estética Automotiva Avançada.</li>
+                  <li>Certificado em Aplicação de Vitrificadores e Proteção de Pintura.</li>
+                  <li>Mais de 15 anos de experiência prática em detalhamento e customização.</li>
+                  <li>Participante ativo de feiras sobre as últimas tendências em cuidados automotivos.</li>
                 </ul>
                 <p className="pt-4">
-                  Na Dogs Garage, seu carro está em mãos experientes e, acima de tudo, apaixonadas por automóveis.
+                  Na Dogs Garage, seu carro está em mãos experientes que tratam cada detalhe com a paixão que ele merece.
                 </p>
               </CardContent>
             </div>
