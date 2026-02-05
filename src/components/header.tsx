@@ -22,7 +22,7 @@ export function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-background/80 backdrop-blur">
+    <header className="w-full border-b bg-background">
       <div className="container flex h-20 items-center justify-between">
         <Logo />
 
