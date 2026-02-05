@@ -6,6 +6,7 @@ import {
   Gauge,
   Car,
   Shield,
+  type LucideIcon,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
@@ -25,7 +26,13 @@ import {
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { placeholderImages } from '@/lib/images';
 
-const services = [
+type Service = {
+  icon: LucideIcon;
+  title: string;
+  description: string;
+};
+
+const services: Service[] = [
   {
     icon: Wrench,
     title: 'Mecânica Geral',
