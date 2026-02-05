@@ -73,14 +73,14 @@ export default function AboutPage() {
 
         <div className="flex justify-center">
           {certificates.slice(0, 1).map((cert) => (
-            <Card key={cert.id} className="overflow-hidden group w-full max-w-xs">
-              <div className="relative aspect-[4/6] bg-muted">
+            <Card key={cert.id} className="overflow-hidden group w-full max-w-sm">
+              <div className="relative aspect-[210/297] bg-muted">
                 <Image
                   src={cert.imageUrl}
                   alt={cert.description}
                   fill
                   className="object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  sizes="(max-width: 384px) 100vw, 384px"
                   data-ai-hint={cert.imageHint}
                 />
               </div>
