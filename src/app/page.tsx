@@ -2,13 +2,10 @@ import Image from 'next/image';
 import Link from 'next/link';
 import {
   ArrowRight,
-  Wrench,
-  Car,
-  Shield,
   type LucideIcon,
-  Cog,
   Sparkles,
   Wind,
+  Shield,
   Droplets,
   Star,
 } from 'lucide-react';
@@ -16,7 +13,6 @@ import { Button } from '@/components/ui/button';
 import {
   Card,
   CardContent,
-  CardDescription,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
@@ -29,6 +25,7 @@ import {
 } from '@/components/ui/carousel';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { placeholderImages } from '@/lib/images';
+import { BackgroundPaths } from '@/components/ui/background-paths';
 
 type Service = {
   icon: LucideIcon;
@@ -82,41 +79,20 @@ const testimonials = [
 
 export default function Home() {
   const rafaelImage = placeholderImages.find((p) => p.id === 'rafael-michelan');
-  const heroImage = placeholderImages.find((p) => p.id === 'hero');
 
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative w-full h-[70vh] md:h-[90vh] bg-background overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          {heroImage && (
-              <Image
-                  src={heroImage.imageUrl}
-                  alt={heroImage.description}
-                  fill
-                  className="object-cover opacity-30"
-                  data-ai-hint={heroImage.imageHint}
-                  priority
-              />
-          )}
-        </div>
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent z-10"></div>
-        
-        <div className="relative z-30 h-full flex flex-col items-center justify-center text-center p-8 text-foreground">
-          <div className="max-w-4xl mx-auto">
-            <h1 className="font-headline text-5xl md:text-6xl font-black">
-              Sua oficina de Estética Automotiva Para Todos Os Modelos
-            </h1>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
-              <Button asChild size="lg" className="rounded-full font-bold bg-accent hover:bg-accent/90 text-accent-foreground">
-                <Link href="/services">
-                  Nossos Serviços <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </Button>
-            </div>
+      <BackgroundPaths title="Sua oficina de Estética Automotiva Para Todos Os Modelos">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
+            <Button asChild size="lg" className="rounded-full font-bold bg-accent hover:bg-accent/90 text-accent-foreground">
+              <Link href="/services">
+                Nossos Serviços <ArrowRight className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
           </div>
-        </div>
-      </section>
+      </BackgroundPaths>
+
 
       {/* Services Section */}
       <section id="services" className="py-16 lg:py-24 bg-background">
