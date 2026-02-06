@@ -1,5 +1,8 @@
+'use client';
+
 import Image from 'next/image';
 import { placeholderImages } from '@/lib/images';
+import { motion } from 'framer-motion';
 
 export default function GalleryPage() {
   const galleryImages = placeholderImages.filter(p => p.id.startsWith('gallery-'));
@@ -16,10 +19,14 @@ export default function GalleryPage() {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-        {galleryImages.map((image) => (
-          <div
+        {galleryImages.map((image, index) => (
+          <motion.div
             key={image.id}
             className="group relative aspect-square rounded-lg overflow-hidden"
+            initial={{ opacity: 0, scale: 0.8 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.4, delay: index * 0.05 }}
           >
             <Image
               src={image.imageUrl}
@@ -32,7 +39,7 @@ export default function GalleryPage() {
              <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
               <p className="text-white text-sm font-bold">{image.description}</p>
             </div>
-          </div>
+          </motion.div>
         ))}
       </div>
     </div>

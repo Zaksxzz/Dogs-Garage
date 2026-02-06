@@ -18,6 +18,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Mail, Phone } from 'lucide-react';
+import { motion } from 'framer-motion';
 
 const formSchema = z.object({
   name: z.string().min(2, {
@@ -68,7 +69,13 @@ export default function ContactPage() {
       </div>
 
       <div className="grid md:grid-cols-5 gap-12">
-        <div className="md:col-span-2 space-y-8">
+        <motion.div
+          className="md:col-span-2 space-y-8"
+          initial={{ opacity: 0, x: -50 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+        >
             <Card className="bg-secondary/30">
                 <CardHeader className="flex-row items-center gap-4">
                     <Mail className="w-8 h-8 text-primary"/>
@@ -97,9 +104,15 @@ export default function ContactPage() {
                     </a>
                 </CardContent>
             </Card>
-        </div>
+        </motion.div>
 
-        <div className="md:col-span-3">
+        <motion.div
+          className="md:col-span-3"
+          initial={{ opacity: 0, x: 50 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+        >
           <Card className="bg-card">
             <CardHeader>
               <CardTitle className="font-bold">Envie sua mensagem</CardTitle>
@@ -170,7 +183,7 @@ export default function ContactPage() {
               </Form>
             </CardContent>
           </Card>
-        </div>
+        </motion.div>
       </div>
     </div>
   );

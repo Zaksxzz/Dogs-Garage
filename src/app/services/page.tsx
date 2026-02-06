@@ -7,6 +7,7 @@ import { Sparkles, Wind, Shield, Droplets, CheckCircle, Cog, type LucideIcon } f
 import Link from 'next/link';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Label } from '@/components/ui/label';
+import { motion } from 'framer-motion';
 
 type Service = {
     id: string;
@@ -81,41 +82,55 @@ export default function ServicesPage() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 items-start">
-        {services.map((service) => {
+        {services.map((service, index) => {
           const Icon = service.icon;
           return (
-            <Card key={service.id} className={'flex flex-col h-full bg-card'}>
-              <CardHeader className="text-center">
-                  <div className="mx-auto bg-primary/10 p-4 rounded-full w-fit">
-                      <Icon className="w-10 h-10 text-primary" />
-                  </div>
-                <CardTitle className="font-headline text-2xl font-bold pt-4">{service.title}</CardTitle>
-                <p className="text-2xl font-bold text-primary">
-                    {new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(service.price)}
-                </p>
-                <CardDescription>{service.description}</CardDescription>
-              </CardHeader>
-              <CardContent className="flex-grow">
-                <ul className="space-y-4 text-muted-foreground">
-                  {service.features.map((feature, index) => (
-                    <li key={index} className="flex items-center">
-                      <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
-                      <span>{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-              </CardContent>
-              <CardFooter>
-                <Button asChild className={'w-full rounded-full font-bold bg-accent text-accent-foreground hover:bg-accent/90'} size="lg">
-                  <Link href="/contact">Contratar Serviço</Link>
-                </Button>
-              </CardFooter>
-            </Card>
+            <motion.div
+              key={service.id}
+              className="h-full"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+            >
+              <Card className={'flex flex-col h-full bg-card'}>
+                <CardHeader className="text-center">
+                    <div className="mx-auto bg-primary/10 p-4 rounded-full w-fit">
+                        <Icon className="w-10 h-10 text-primary" />
+                    </div>
+                  <CardTitle className="font-headline text-2xl font-bold pt-4">{service.title}</CardTitle>
+                  <p className="text-2xl font-bold text-primary">
+                      {new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(service.price)}
+                  </p>
+                  <CardDescription>{service.description}</CardDescription>
+                </CardHeader>
+                <CardContent className="flex-grow">
+                  <ul className="space-y-4 text-muted-foreground">
+                    {service.features.map((feature, index) => (
+                      <li key={index} className="flex items-center">
+                        <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
+                        <span>{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </CardContent>
+                <CardFooter>
+                  <Button asChild className={'w-full rounded-full font-bold bg-accent text-accent-foreground hover:bg-accent/90'} size="lg">
+                    <Link href="/contact">Contratar Serviço</Link>
+                  </Button>
+                </CardFooter>
+              </Card>
+            </motion.div>
           );
         })}
       </div>
 
-      <div className="mt-16">
+      <motion.div className="mt-16"
+        initial={{ opacity: 0, y: 50 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.7 }}
+      >
         <Card className="bg-card border-primary border-2 shadow-lg">
             <CardHeader className="text-center">
                 <div className="mx-auto bg-primary/10 p-4 rounded-full w-fit">
@@ -151,7 +166,7 @@ export default function ServicesPage() {
                 {selectedServices.length === 0 && <p className="text-sm text-muted-foreground">Selecione pelo menos um serviço.</p>}
             </CardFooter>
         </Card>
-      </div>
+      </motion.div>
 
     </div>
   );

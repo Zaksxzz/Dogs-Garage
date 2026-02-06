@@ -1,11 +1,19 @@
+'use client';
+
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Bot } from 'lucide-react';
 import Link from 'next/link';
+import { motion } from 'framer-motion';
 
 export default function BlogPage() {
   return (
     <div className="container mx-auto px-4 py-16 lg:py-24">
-      <div className="max-w-3xl mx-auto text-center">
+      <motion.div
+        className="max-w-3xl mx-auto text-center"
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.7 }}>
         <Bot className="w-16 h-16 mx-auto text-primary" />
         <h1 className="font-headline text-4xl md:text-5xl font-black mt-6">
           Blog Inteligente da Dogs Garage
@@ -21,7 +29,7 @@ export default function BlogPage() {
             Gerar Post com IA <ArrowRight className="ml-2 h-5 w-5" />
           </Link>
         </Button>
-      </div>
+      </motion.div>
     </div>
   );
 }

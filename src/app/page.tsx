@@ -1,3 +1,5 @@
+'use client';
+
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -26,6 +28,7 @@ import {
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { placeholderImages } from '@/lib/images';
 import { BackgroundPaths } from '@/components/ui/background-paths';
+import { motion } from 'framer-motion';
 
 type Service = {
   icon: LucideIcon;
@@ -106,20 +109,28 @@ export default function Home() {
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {services.map((service) => {
+            {services.map((service, index) => {
               const Icon = service.icon;
               return (
-                <Card key={service.title} className="text-left p-4 transition-colors hover:bg-secondary">
-                  <CardHeader>
-                    <div className="mb-4">
-                      <Icon className="w-8 h-8 text-primary" />
-                    </div>
-                    <CardTitle className="font-headline font-bold text-xl">{service.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">{service.description}</p>
-                  </CardContent>
-                </Card>
+                <motion.div
+                  key={service.title}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.5, delay: index * 0.1 }}
+                >
+                  <Card className="text-left p-4 transition-colors hover:bg-secondary h-full">
+                    <CardHeader>
+                      <div className="mb-4">
+                        <Icon className="w-8 h-8 text-primary" />
+                      </div>
+                      <CardTitle className="font-headline font-bold text-xl">{service.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <p className="text-muted-foreground">{service.description}</p>
+                    </CardContent>
+                  </Card>
+                </motion.div>
               );
             })}
           </div>
@@ -137,7 +148,13 @@ export default function Home() {
       <section id="about" className="py-16 lg:py-32 bg-secondary/30">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div className="order-2 md:order-1">
+            <motion.div
+              className="order-2 md:order-1"
+              initial={{ opacity: 0, x: -50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+            >
               <h2 className="font-headline text-4xl md:text-5xl font-black">
                 Conheça o Especialista: Rafael Michelan
               </h2>
@@ -149,8 +166,14 @@ export default function Home() {
                   Saiba mais sobre o Rafael <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
-            </div>
-            <div className="order-1 md:order-2 flex justify-center">
+            </motion.div>
+            <motion.div
+              className="order-1 md:order-2 flex justify-center"
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+            >
               {rafaelImage && (
                  <div className="w-80 h-80 relative">
                    <Image
@@ -163,7 +186,7 @@ export default function Home() {
                    />
                  </div>
               )}
-            </div>
+            </motion.div>
           </div>
         </div>
       </section>
@@ -189,7 +212,13 @@ export default function Home() {
             <CarouselContent>
               {testimonials.map((testimonial, index) => (
                 <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                  <div className="p-1 h-full">
+                  <motion.div
+                    className="p-1 h-full"
+                    initial={{ opacity: 0, scale: 0.9 }}
+                    whileInView={{ opacity: 1, scale: 1 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.5, delay: index * 0.1 }}
+                  >
                     <Card className="flex flex-col justify-between h-full bg-secondary/30">
                       <CardContent className="pt-6">
                         <div className="flex items-center gap-0.5 mb-2">
@@ -221,7 +250,7 @@ export default function Home() {
                         </div>
                       </CardHeader>
                     </Card>
-                  </div>
+                  </motion.div>
                 </CarouselItem>
               ))}
             </CarouselContent>

@@ -1,4 +1,7 @@
+'use client';
+
 import { BlogGenerator } from "@/components/blog-generator";
+import { motion } from "framer-motion";
 
 export default function GenerateBlogPage() {
     return (
@@ -11,7 +14,14 @@ export default function GenerateBlogPage() {
                     Preencha os campos abaixo para que nossa inteligência artificial crie um post exclusivo para você sobre cuidados com carros.
                 </p>
             </div>
-            <BlogGenerator />
+            <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.7 }}
+            >
+                <BlogGenerator />
+            </motion.div>
         </div>
     )
 }
