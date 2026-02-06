@@ -14,6 +14,7 @@ const navLinks = [
   { href: '/', label: 'Início' },
   { href: '/about', label: 'Sobre' },
   { href: '/services', label: 'Serviços' },
+  { href: '/blog', label: 'Blog' },
   { href: '/contact', label: 'Contato' },
   { href: '/location', label: 'Localização' },
 ];
